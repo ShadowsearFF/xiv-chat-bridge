@@ -4,10 +4,20 @@
 
 [Italiano](README.it.md)
 
-Read and answer your Final Fantasy XIV chat from your iPhone or iPad.
+XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your hotbars, map, party and duties. A Dalamud plugin on your PC connects the game to the app.
 
 > [!WARNING]
 > Dalamud and third-party plugins break Square Enix's Terms of Service. Use them at your own risk.
+
+## Get it
+
+**Plugin:** add this address in Dalamud, then [follow the steps](#install-the-plugin).
+
+```
+https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
+```
+
+**App:** the public TestFlight isn't open yet. The link will appear here.
 
 <p>
   <img src="images/chat.png" width="32%" alt="Chat filtered by Party, FC and Tell">
@@ -15,32 +25,50 @@ Read and answer your Final Fantasy XIV chat from your iPhone or iPad.
   <img src="images/duty.png" width="32%" alt="Duty Finder with a roulette in the queue">
 </p>
 
-## What it does
+## What you can do
 
-- **Chat:** follow every channel, reply, and translate messages on your device.
-- **Alerts:** get tells, duty pops and retainer returns, even with the app in the background.
-- **Duty Finder and Party Finder:** browse, queue up and join parties.
-- **Controller:** use hotbars, macros and emotes, or move your character.
-- **Map, friends and party:** check them without going back to your PC.
+**Chat**
+- Read and answer every channel, and show only the ones you want.
+- Translate messages, or your own reply, right on your device.
+- Tap a name to send a tell, invite or mute a player.
+- Tap a linked item to see its market prices.
+
+**Alerts**
+- Get tells, mentions, duty pops, ready checks and party invites while the app is in the background.
+- Follow your queue on the Lock Screen and in the Dynamic Island.
+- Know when your Retainers are back.
+
+**Duties**
+- Queue for a roulette or up to five duties, with options such as Unrestricted Party.
+- Browse the Party Finder, join a party or link it in chat.
+- Check resets, currencies and Free Company members online in the Journal.
+
+**People and map**
+- Watch your party's HP and MP, and tap a member to target them.
+- See which friends are online and where they are.
+- Follow your position, browse every map and send a flag to chat.
+
+**Controller**
+- Use hotbars, cross hotbars, the Quick Panel, macros and emotes.
+- Move your character and camera, pick targets and jump.
+- Switch the game between gamepad and mouse mode.
+- Use the trackpad for the game's cursor, with the game window in front.
+- Log out or close the game.
+
+The app has five dark themes and works in English and Italian. The plugin's own window is in Italian for now.
+
+No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with made-up players.
 
 ## What you need
 
 - A Windows PC running the game through XIVLauncher, with Dalamud on.
 - An iPhone or iPad with iOS 27 or later.
-- The XIV Chat app. Its public TestFlight isn't open yet; the link will appear here.
-
-The app is in English and Italian. The plugin's own window is in Italian for now.
 
 ## Install the plugin
 
 1. In game, type `/xlsettings` and open **Experimental**.
-2. Under **Custom Plugin Repositories**, paste this address, press **+** and save:
-
-   ```
-   https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
-   ```
-
-3. Type `/xlplugins`, search for **XIV Chat Bridge** and install it.
+2. Under **Custom Plugin Repositories**, paste the [address above](#get-it), press **+** and save.
+3. Type `/xlplugins`, open **All Plugins**, search for **XIV Chat Bridge** and install it.
 4. If Windows asks about network access, allow private networks only.
 
 Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.1.zip). Installed by hand, it won't update itself.

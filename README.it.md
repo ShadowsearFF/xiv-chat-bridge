@@ -4,10 +4,20 @@
 
 [English](README.md)
 
-Leggi e scrivi nella chat di Final Fantasy XIV da iPhone e iPad.
+XIV Chat porta su iPhone e iPad la chat di Final Fantasy XIV, insieme a hotbar, mappa, gruppo e Duty. Un plugin di Dalamud sul PC collega il gioco all'app.
 
 > [!WARNING]
 > Dalamud e i plugin di terze parti violano i termini di servizio di Square Enix. Li usi a tuo rischio.
+
+## Scarica
+
+**Plugin:** aggiungi questo indirizzo in Dalamud, poi [segui i passi](#installa-il-plugin).
+
+```
+https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
+```
+
+**App:** il TestFlight pubblico non è ancora aperto. Il link comparirà qui.
 
 <p>
   <img src="images/chat.png" width="32%" alt="Chat filtrata per Party, FC e Tell">
@@ -15,30 +25,50 @@ Leggi e scrivi nella chat di Final Fantasy XIV da iPhone e iPad.
   <img src="images/duty.png" width="32%" alt="Duty Finder con una roulette in coda">
 </p>
 
-## Cosa fa
+## Cosa puoi fare
 
-- **Chat:** segui tutti i canali, rispondi e traduci i messaggi sul dispositivo.
-- **Avvisi:** ricevi Tell, Duty pronti e Retainer tornati, anche con l'app in background.
-- **Duty Finder e Party Finder:** sfoglia, iscriviti e unisciti ai gruppi.
-- **Controller:** usa hotbar, macro ed emote, o muovi il personaggio.
-- **Mappa, amici e gruppo:** li controlli senza tornare al PC.
+**Chat**
+- Leggi e rispondi in tutti i canali, o mostra solo quelli che vuoi.
+- Traduci i messaggi, o la tua risposta, direttamente sul dispositivo.
+- Tocca un nome per mandare un Tell, invitare o silenziare.
+- Tocca un oggetto linkato per vedere i prezzi del mercato.
+
+**Avvisi**
+- Ricevi Tell, menzioni, Duty pronti, ready check e inviti anche con l'app in background.
+- Segui la coda sulla schermata di blocco e nella Dynamic Island.
+- Scopri quando tornano i Retainers.
+
+**Missioni**
+- Iscriviti a una Roulette o fino a cinque Duty, con opzioni come Unrestricted Party.
+- Sfoglia il Party Finder, unisciti a un gruppo o linkalo in chat.
+- Controlla reset, valute e membri della Free Company online nel Diario.
+
+**Persone e mappa**
+- Segui HP e MP del gruppo e tocca un membro per prenderlo di mira.
+- Vedi quali amici sono online e dove si trovano.
+- Segui la tua posizione, sfoglia tutte le mappe e manda un segnalino in chat.
+
+**Controller**
+- Usa hotbar, cross hotbar, Quick Panel, macro ed emote.
+- Muovi personaggio e telecamera, scegli i bersagli e salta.
+- Passa dalla modalità gamepad a quella mouse e tastiera nel gioco.
+- Usa il trackpad per il cursore, con la finestra del gioco in primo piano.
+- Fai Logout o chiudi il gioco.
+
+L'app ha cinque temi scuri ed è in italiano e inglese.
+
+Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarla con giocatori inventati.
 
 ## Cosa serve
 
 - Un PC Windows con il gioco avviato da XIVLauncher e Dalamud attivo.
 - Un iPhone o iPad con iOS 27 o successivo.
-- L'app XIV Chat. Il TestFlight pubblico non è ancora aperto: il link comparirà qui.
 
 ## Installa il plugin
 
 1. Nel gioco scrivi `/xlsettings` e apri **Experimental**.
-2. In **Custom Plugin Repositories** incolla questo indirizzo, premi **+** e salva:
-
-   ```
-   https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
-   ```
-
-3. Scrivi `/xlplugins`, cerca **XIV Chat Bridge** e installalo.
+2. In **Custom Plugin Repositories** incolla l'[indirizzo qui sopra](#scarica), premi **+** e salva.
+3. Scrivi `/xlplugins`, apri **Tutti i Plugin**, cerca **XIV Chat Bridge** e installalo.
 4. Se Windows chiede l'accesso alla rete, consenti solo le reti private.
 
 Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.1.zip). Installato a mano, non si aggiorna da solo.
