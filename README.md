@@ -43,7 +43,7 @@ The app is in English and Italian. The plugin's own window is in Italian for now
 3. Type `/xlplugins`, search for **XIV Chat Bridge** and install it.
 4. If Windows asks about network access, allow private networks only.
 
-Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.8.0.zip). Installed by hand, it won't update itself.
+Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.1.zip). Installed by hand, it won't update itself.
 
 ## Connect the app
 
