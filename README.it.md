@@ -75,6 +75,8 @@ Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.1.zip). Install
 
 ## Collega l'app
 
+App e plugin devono essere entrambi alla versione 0.9.2 o successiva.
+
 1. Tieni telefono e PC sulla stessa rete Wi-Fi.
 2. Nel gioco scrivi `/xivchat` e copia il token.
 3. Nelle impostazioni dell'app scegli il PC, inserisci il token e tocca **Connetti**.
@@ -87,12 +89,15 @@ Dalamud trova da solo le nuove versioni. Per installarle in automatico:
 2. Scegli **Auto-update main repository plugins**.
 3. In **Per-plugin overrides** aggiungi XIV Chat Bridge e scegli **Always update this**.
 
+Arrivi da una versione precedente? La 0.9.2 crea un token nuovo: copialo una volta da `/xivchat` nell'app.
+
 ## Privacy e sicurezza
 
 - La chat passa direttamente dal PC al tuo dispositivo, senza server in mezzo.
 - L'app contatta il Lodestone per i ritratti e Universalis per i prezzi.
 - Senza il tuo token nessuno si collega. Puoi cambiarlo in `/xivchat`.
-- Il collegamento non è cifrato. Fuori casa usa una VPN come [Tailscale](https://tailscale.com).
+- Il collegamento è cifrato e il token non viene mai trasmesso.
+- Fuori casa usa una VPN come [Tailscale](https://tailscale.com).
 - Non aprire mai la porta del plugin sul router.
 - Il controllo dal telefono parte attivo. Puoi spegnerlo in `/xivchat`.
 
