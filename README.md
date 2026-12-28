@@ -29,7 +29,7 @@ Read and answer your Final Fantasy XIV chat from your iPhone or iPad.
 - An iPhone or iPad with iOS 27 or later.
 - The XIV Chat app. Its public TestFlight isn't open yet; the link will appear here.
 
-The app and the plugin are in Italian for now.
+The app is in English and Italian. The plugin's own window is in Italian for now.
 
 ## Install the plugin
 
@@ -49,7 +49,7 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.8.0.zip). Installed 
 
 1. Put your phone and PC on the same Wi-Fi.
 2. In game, type `/xivchat` and copy the token.
-3. In the app's settings, pick your PC, enter the token and tap **Connetti**.
+3. In the app's settings, pick your PC, enter the token and tap **Connect**.
 
 ## Updates
 
