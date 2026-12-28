@@ -1,0 +1,75 @@
+<img src="images/icon.png" width="96" alt="">
+
+# XIV Chat
+
+[Italiano](README.it.md)
+
+Read and answer your Final Fantasy XIV chat from your iPhone or iPad.
+
+> [!WARNING]
+> Dalamud and third-party plugins break Square Enix's Terms of Service. Use them at your own risk.
+
+<p>
+  <img src="images/chat.png" width="32%" alt="Chat filtered by Party, FC and Tell">
+  <img src="images/controller.png" width="32%" alt="Controller with hotbars, sticks and target buttons">
+  <img src="images/duty.png" width="32%" alt="Duty Finder with a roulette in the queue">
+</p>
+
+## What it does
+
+- **Chat:** follow every channel, reply, and translate messages on your device.
+- **Alerts:** get tells, duty pops and retainer returns, even with the app in the background.
+- **Duty Finder and Party Finder:** browse, queue up and join parties.
+- **Controller:** use hotbars, macros and emotes, or move your character.
+- **Map, friends and party:** check them without going back to your PC.
+
+## What you need
+
+- A Windows PC running the game through XIVLauncher, with Dalamud on.
+- An iPhone or iPad with iOS 27 or later.
+- The XIV Chat app. Its public TestFlight isn't open yet; the link will appear here.
+
+The app and the plugin are in Italian for now.
+
+## Install the plugin
+
+1. In game, type `/xlsettings` and open **Experimental**.
+2. Under **Custom Plugin Repositories**, paste this address, press **+** and save:
+
+   ```
+   https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
+   ```
+
+3. Type `/xlplugins`, search for **XIV Chat Bridge** and install it.
+4. If Windows asks about network access, allow private networks only.
+
+Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.8.0.zip). Installed by hand, it won't update itself.
+
+## Connect the app
+
+1. Put your phone and PC on the same Wi-Fi.
+2. In game, type `/xivchat` and copy the token.
+3. In the app's settings, pick your PC, enter the token and tap **Connetti**.
+
+## Updates
+
+Dalamud finds new versions on its own. To install them automatically:
+
+1. Open the auto-update settings in `/xlsettings`.
+2. Choose **Auto-update main repository plugins**.
+3. Under **Per-plugin overrides**, add XIV Chat Bridge and pick **Always update this**.
+
+## Privacy and safety
+
+- Chat goes straight from your PC to your device, with no server in between.
+- The app contacts the Lodestone for portraits and Universalis for item prices.
+- Nobody can connect without your token. You can replace it in `/xivchat`.
+- The connection isn't encrypted. Away from home, use a VPN such as [Tailscale](https://tailscale.com).
+- Never open the plugin's port on your router.
+- Phone control starts switched on. You can turn it off in `/xivchat`.
+
+## Problems?
+
+[Open an issue](https://github.com/ShadowsearFF/xiv-chat-bridge/issues) and say what happened. Never post your token.
+
+<sub>Unofficial project, not affiliated with Square Enix. FINAL FANTASY is a trademark of Square Enix Holdings Co., Ltd. [Third-party licenses](THIRD-PARTY-NOTICES.txt)</sub>
