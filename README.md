@@ -20,9 +20,13 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 **App:** the public TestFlight isn't open yet. The link will appear here.
 
 <p>
-  <img src="images/chat.png" width="32%" alt="Chat filtered by Party, FC and Tell">
-  <img src="images/controller.png" width="32%" alt="Controller with hotbars, sticks and target buttons">
-  <img src="images/duty.png" width="32%" alt="Duty Finder with a roulette in the queue">
+  <img src="images/wide.png" width="100%" alt="Chat with the party and the map next to it, on an open iPhone Duo">
+</p>
+<p>
+  <img src="images/controller.png" width="24%" alt="Controller with cross hotbar, sticks and target buttons">
+  <img src="images/duty.png" width="24%" alt="Duty Finder with a roulette in the queue">
+  <img src="images/party-finder.png" width="24%" alt="Party Finder listings with open roles">
+  <img src="images/map.png" width="24%" alt="Map with the coordinate grid">
 </p>
 
 ## What you can do
@@ -46,7 +50,9 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 **People and map**
 - Watch your party's HP and MP, and tap a member to target them.
 - See which friends are online and where they are.
-- Follow your position, browse every map and send a flag to chat.
+- Follow your position on a coordinate grid, and touch any point to read its coordinates.
+- Browse every map and send a flag to chat.
+- Keep the map and your party next to the chat on iPad and an open iPhone Duo.
 
 **Controller**
 - Use hotbars, cross hotbars, the Quick Panel, macros and emotes.

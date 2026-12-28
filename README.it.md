@@ -20,9 +20,13 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 **App:** il TestFlight pubblico non è ancora aperto. Il link comparirà qui.
 
 <p>
-  <img src="images/chat.png" width="32%" alt="Chat filtrata per Party, FC e Tell">
-  <img src="images/controller.png" width="32%" alt="Controller con hotbar, levette e pulsanti del bersaglio">
-  <img src="images/duty.png" width="32%" alt="Duty Finder con una roulette in coda">
+  <img src="images/wide.png" width="100%" alt="Chat con gruppo e mappa accanto, su iPhone Duo aperto">
+</p>
+<p>
+  <img src="images/controller.png" width="24%" alt="Controller con cross hotbar, levette e pulsanti del bersaglio">
+  <img src="images/duty.png" width="24%" alt="Duty Finder con una roulette in coda">
+  <img src="images/party-finder.png" width="24%" alt="Annunci del Party Finder con i ruoli liberi">
+  <img src="images/map.png" width="24%" alt="Mappa con la griglia delle coordinate">
 </p>
 
 ## Cosa puoi fare
@@ -46,7 +50,9 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 **Persone e mappa**
 - Segui HP e MP del gruppo e tocca un membro per prenderlo di mira.
 - Vedi quali amici sono online e dove si trovano.
-- Segui la tua posizione, sfoglia tutte le mappe e manda un segnalino in chat.
+- Segui la tua posizione su una griglia e tocca un punto per leggerne le coordinate.
+- Sfoglia tutte le mappe e manda un segnalino in chat.
+- Tieni mappa e gruppo accanto alla chat su iPad e iPhone Duo aperto.
 
 **Controller**
 - Usa hotbar, cross hotbar, Quick Panel, macro ed emote.
