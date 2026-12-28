@@ -41,7 +41,7 @@ Leggi e scrivi nella chat di Final Fantasy XIV da iPhone e iPad.
 3. Scrivi `/xlplugins`, cerca **XIV Chat Bridge** e installalo.
 4. Se Windows chiede l'accesso alla rete, consenti solo le reti private.
 
-Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.8.0.zip). Installato a mano, non si aggiorna da solo.
+Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.0.zip). Installato a mano, non si aggiorna da solo.
 
 ## Collega l'app
 
