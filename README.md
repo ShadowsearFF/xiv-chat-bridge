@@ -17,7 +17,7 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 ```
 
-**App:** the public TestFlight isn't open yet. The link will appear here.
+**App:** first, install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions. XIV Chat's public test isn't open yet: the invite link will appear here.
 
 <p>
   <img src="images/wide.png" width="100%" alt="Chat with the party and the map next to it, on an open iPhone Duo">
