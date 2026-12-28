@@ -61,7 +61,7 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 - Use the trackpad for the game's cursor, with the game window in front.
 - Log out or close the game.
 
-The app has five dark themes and works in English and Italian. The plugin's own window is in Italian for now.
+The app has five dark themes and works in English and Italian.
 
 No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with made-up players.
 
