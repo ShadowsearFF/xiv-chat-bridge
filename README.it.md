@@ -73,7 +73,12 @@ Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarl
 ## Installa il plugin
 
 1. Nel gioco scrivi `/xlsettings` e apri **Experimental**.
-2. In **Custom Plugin Repositories** incolla l'[indirizzo qui sopra](#scarica), premi **+** e salva.
+2. In **Custom Plugin Repositories** incolla questo indirizzo, premi **+** e salva:
+
+   ```
+   https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
+   ```
+
 3. Scrivi `/xlplugins`, apri **Tutti i Plugin**, cerca **XIV Chat Bridge** e installalo.
 4. Se Windows chiede l'accesso alla rete, consenti solo le reti private.
 
