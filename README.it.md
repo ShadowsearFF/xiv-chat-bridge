@@ -17,7 +17,7 @@ XIV Chat porta su iPhone e iPad la chat di Final Fantasy XIV, insieme a hotbar, 
 https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 ```
 
-**App:** per prima cosa installa [TestFlight](https://apps.apple.com/it/app/testflight/id899247664), l'app di Apple per le versioni di prova. Il test pubblico di XIV Chat non è ancora aperto: il link d'invito comparirà qui.
+**App:** per prima cosa installa [TestFlight](https://apps.apple.com/it/app/testflight/id899247664), l'app di Apple per le versioni di prova. Poi apri l'[invito a XIV Chat](https://testflight.apple.com/join/6PNJYecK) dall'iPhone o dall'iPad.
 
 <p>
   <img src="images/wide.png" width="100%" alt="Chat con gruppo e mappa accanto, su iPhone Duo aperto">
