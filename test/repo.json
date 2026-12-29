@@ -3,7 +3,7 @@
     "Author":  "ShadowsearFF",
     "Name":  "XIV Chat Bridge",
     "InternalName":  "XIVChatBridge",
-    "AssemblyVersion":  "0.9.10.1",
+    "AssemblyVersion":  "0.9.10.2",
     "Punchline":  "Read and answer game chat from your iPhone or iPad.",
     "Description":  "Connects the game to the XIV Chat app over your home network or VPN.\nType /xivchat to see the address and token.",
     "ApplicableVersion":  "any",
@@ -19,8 +19,8 @@
     "LoadPriority":  0,
     "IconUrl":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/images/icon.png",
     "AcceptsFeedback":  false,
-    "LastUpdate":  1798585461,
-    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.10.1.zip",
-    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.10.1.zip"
+    "LastUpdate":  1798585644,
+    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.10.2.zip",
+    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.10.2.zip"
 }
 ]
