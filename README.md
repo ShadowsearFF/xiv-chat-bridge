@@ -4,7 +4,7 @@
 
 [Italiano](README.it.md)
 
-XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your hotbars, map, party and duties. A Dalamud plugin on your PC connects the game to the app.
+XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your party, fights, duties, map and hotbars. A Dalamud plugin on your PC connects the game to the app.
 
 > [!WARNING]
 > Dalamud and third-party plugins break Square Enix's Terms of Service. Use them at your own risk.
@@ -23,33 +23,55 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
   <img src="images/wide.png" width="100%" alt="Chat with the party and the map next to it, on an open iPhone Duo">
 </p>
 <p>
+  <img src="images/dashboard.png" width="24%" alt="Dashboard with chat, party and battle tiles">
+  <img src="images/battle.png" width="24%" alt="Damage per second for you and your party">
   <img src="images/controller.png" width="24%" alt="Controller with cross hotbar, sticks and target buttons">
-  <img src="images/duty.png" width="24%" alt="Duty Finder with a roulette in the queue">
   <img src="images/party-finder.png" width="24%" alt="Party Finder listings with open roles">
-  <img src="images/map.png" width="24%" alt="Map with the coordinate grid">
 </p>
 
 ## What you can do
 
+**Home**
+- Build your Dashboard with up to four of twenty tiles, such as chat, recent tells, Party Finder or free bag space.
+- Keep chat, party and friends one tap away.
+
 **Chat**
 - Read and answer every channel, and show only the ones you want.
+- Follow each tell as its own conversation.
+- Search your messages, and answer faster with Quick Replies.
 - Translate messages, or your own reply, right on your device.
 - Tap a name to send a tell, invite or mute a player.
-- Tap a linked item to see its market prices.
+
+**Battle**
+- See your party's damage, healing and damage taken during the fight.
+- Open a player to see abilities, targets, effects and deaths.
+- Go back to past fights by duty, add notes and compare attempts.
+- Review each pull on its own, or open **Whole Instance** in **History** to add them up. Boss fights have a crown.
+- Choose **Bosses Only** to leave out trash mobs.
+- Follow your own progress in each duty.
+- Export a fight as an image or a spreadsheet, with other players' names hidden if you like.
+
+Battle starts switched off and needs another plugin: [set up IINACT](#set-up-iinact).
 
 **Alerts**
 - Get tells, mentions, duty pops, ready checks and party invites while the app is in the background.
+- Choose words that send you an alert when someone writes them.
+- Know when a friend logs in, a Retainer is back or the weekly reset arrives.
 - Follow your queue on the Lock Screen and in the Dynamic Island.
-- Know when your Retainers are back.
 
-**Duties**
+Silent audio keeps the app connected in the background. To stop it, turn off **Stay Connected in Background**.
+
+**Adventure**
 - Queue for a roulette or up to five duties, with options such as Unrestricted Party.
 - Browse the Party Finder, join a party or link it in chat.
-- Check resets, currencies and Free Company members online in the Journal.
+- In the **Journal**, tick off daily and weekly activities, and see the time left until each reset.
+- In **Items**, search your bags, Armoury Chest, saddlebag and Retainers.
+- Follow an item there to check its market prices, and get an alert when it drops below the price you set.
+- Put your queue, Retainers and resets on the Home Screen with a widget.
 
 **People and map**
 - Watch your party's HP and MP, and tap a member to target them.
-- See which friends are online and where they are.
+- See which friends and Free Company members are online, also from the Dashboard.
 - Follow your position on a coordinate grid, and touch any point to read its coordinates.
 - Browse every map and send a flag to chat.
 - Keep the map and your party next to the chat on iPad and an open iPhone Duo.
@@ -61,7 +83,18 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 - Use the trackpad for the game's cursor, with the game window in front.
 - Log out or close the game.
 
-The app has five dark themes and works in English and Italian.
+**Look**
+- Pick one of ten themes inspired by the cities, from Limsa Lominsa to Solution Nine, or one of five plain colors.
+- Turn animations off whenever you like.
+
+<p>
+  <img src="images/theme-limsa-lominsa.png" width="24%" alt="Limsa Lominsa theme">
+  <img src="images/theme-gridania.png" width="24%" alt="Gridania theme">
+  <img src="images/theme-kugane.png" width="24%" alt="Kugane theme">
+  <img src="images/theme-crystarium.png" width="24%" alt="Crystarium theme">
+</p>
+
+The app works in English and Italian.
 
 No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with made-up players.
 
@@ -86,11 +119,45 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.10.2.zip). Install
 
 ## Connect the app
 
-The app and the plugin both need version 0.9.2 or later.
+Everything on this page needs app version 0.9.10 and plugin version 0.9.10.2, or later.
 
 1. Put your phone and PC on the same Wi-Fi.
 2. In game, type `/xivchat` and copy the token.
 3. In the app's settings, pick your PC, enter the token and tap **Connect**.
+
+## Set up IINACT
+
+[IINACT](https://github.com/marzent/IINACT) is a separate plugin by marzent. It works out the damage and healing you see in Battle.
+
+1. In game, type `/xlsettings` and open **Experimental**.
+2. Under **Custom Plugin Repositories**, paste this address, press **+** and save:
+
+   ```
+   https://raw.githubusercontent.com/marzent/IINACT/main/repo.json
+   ```
+
+3. Type `/xlplugins`, search for **IINACT** and install it.
+4. Type `/iinact`. The **Status** tab should say **Listening on**.
+5. In the app, open **Battle** and tap **Turn On**.
+
+XIV Chat Bridge finds IINACT by itself. The numbers appear when your character joins a fight.
+
+**Reading the numbers**
+- Damage over time and shields are estimates. Healing includes overhealing.
+- Limit Breaks are marked in the caster's abilities. They don't count toward DPS or damage percentages.
+- **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and DPS is based on it.
+- In older duties, some bosses may not be recognized.
+- In a cross-world party outside a duty, you only see your own character.
+
+**The log on your PC**
+
+IINACT saves a log in `Documents\IINACT`, and it includes your chat. XIV Chat doesn't need it. To change this, type `/iinact` and open **Parser**:
+- To stop the log, turn off **Write out network log file**.
+- To leave out only the chat, turn off **Include chat and echo messages in log files**.
+
+**Credits**
+
+Battle exists thanks to [IINACT](https://github.com/marzent/IINACT) by marzent. IINACT builds on [FFXIV_ACT_Plugin](https://github.com/ravahn/FFXIV_ACT_Plugin) by ravahn and [OverlayPlugin](https://github.com/OverlayPlugin/OverlayPlugin) by RainbowMage, hibiyasleep and ngld. These projects are independent and not affiliated with XIV Chat.
 
 ## Updates
 
@@ -106,6 +173,7 @@ Coming from an earlier version? Version 0.9.2 creates a new token: copy it from 
 
 - Chat goes straight from your PC to your device, with no server in between.
 - The app contacts the Lodestone for portraits and Universalis for item prices.
+- Your fight history, ticked activities and followed items stay on your device.
 - Nobody can connect without your token. You can replace it in `/xivchat`.
 - The connection is encrypted, and your token is never sent over it.
 - Away from home, use a VPN such as [Tailscale](https://tailscale.com).
