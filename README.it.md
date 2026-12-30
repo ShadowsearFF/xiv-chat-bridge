@@ -23,10 +23,10 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
   <img src="images/wide.png" width="100%" alt="Chat con gruppo e mappa accanto, su iPhone Duo aperto">
 </p>
 <p>
-  <img src="images/dashboard.png" width="24%" alt="Dashboard con chat, gruppo e battaglia">
-  <img src="images/battle.png" width="24%" alt="Danni al secondo tuoi e del gruppo">
-  <img src="images/controller.png" width="24%" alt="Controller con cross hotbar, levette e pulsanti del bersaglio">
-  <img src="images/party-finder.png" width="24%" alt="Annunci del Party Finder con i ruoli liberi">
+  <img src="images/dashboard.png" width="23%" alt="Dashboard con chat, gruppo e battaglia">
+  <img src="images/battle.png" width="23%" alt="Danni al secondo tuoi e del gruppo">
+  <img src="images/controller.png" width="23%" alt="Controller con cross hotbar, levette e pulsanti del bersaglio">
+  <img src="images/party-finder.png" width="23%" alt="Annunci del Party Finder con i ruoli liberi">
 </p>
 
 ## Cosa puoi fare
@@ -88,10 +88,10 @@ Un audio muto tiene l'app collegata in background. Per fermarlo, spegni **Resta 
 - Spegni le animazioni quando vuoi.
 
 <p>
-  <img src="images/theme-limsa-lominsa.png" width="24%" alt="Tema Limsa Lominsa">
-  <img src="images/theme-gridania.png" width="24%" alt="Tema Gridania">
-  <img src="images/theme-kugane.png" width="24%" alt="Tema Kugane">
-  <img src="images/theme-crystarium.png" width="24%" alt="Tema Crystarium">
+  <img src="images/theme-limsa-lominsa.png" width="23%" alt="Tema Limsa Lominsa">
+  <img src="images/theme-gridania.png" width="23%" alt="Tema Gridania">
+  <img src="images/theme-kugane.png" width="23%" alt="Tema Kugane">
+  <img src="images/theme-crystarium.png" width="23%" alt="Tema Crystarium">
 </p>
 
 L'app è in italiano e inglese.
