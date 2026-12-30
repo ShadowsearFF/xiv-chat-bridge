@@ -104,10 +104,17 @@ Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino 
 
 - **Confronto:** metti fianco a fianco fino a quattro giocatori dello stesso combattimento, o due tue prove.
 - **Allenamento:** salva una rotation per il tuo job, poi seguila dal vivo mentre combatti e scopri quanto l'hai rispettata. XIV Chat non preme mai una skill al posto tuo.
-- **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo.
+- **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo. iPhone, iPhone Duo e iPad hanno ognuno la propria disposizione.
 - **Personaggi:** chat, combattimenti e progressi restano divisi per personaggio.
-- **iCloud:** ritrova impostazioni e rotation su iPhone e iPad. Resta spento finché non lo accendi, e scegli tu se aggiungere lo storico dei combattimenti.
+- **iCloud:** ritrova preferenze e rotation su tutti i tuoi dispositivi. Resta spento finché non lo accendi, e scegli tu se aggiungere lo storico dei combattimenti.
 - **Barra nuova:** Allenamento ha una scheda tutta sua e la mappa passa in Avventura.
+
+<p>
+  <img src="images/compare.png" width="23%" alt="Due giocatori a confronto su un grafico dei danni">
+  <img src="images/training.png" width="23%" alt="Allenamento con la prossima skill e la tua sequenza">
+  <img src="images/training-result.png" width="23%" alt="Riepilogo della prova con la fedeltà alla rotation">
+  <img src="images/dashboard-edit.png" width="23%" alt="Riquadri della Dashboard da spostare e ridimensionare">
+</p>
 
 ## Cosa serve
 
@@ -186,7 +193,7 @@ Arrivi da una versione precedente? La 0.9.2 crea un token nuovo: copialo una vol
 - La chat passa direttamente dal PC al tuo dispositivo, senza server in mezzo.
 - L'app contatta il Lodestone per i ritratti e Universalis per i prezzi.
 - Senza iCloud, i tuoi dati restano sul dispositivo.
-- Dall'app 0.9.13 puoi accendere iCloud. Impostazioni, rotation ed elenchi vanno allora nel tuo spazio iCloud privato.
+- Dall'app 0.9.13 puoi accendere iCloud. Preferenze, rotation ed elenchi vanno allora nel tuo spazio iCloud privato.
 - Lo storico dei combattimenti comprende i nomi degli altri giocatori: va su iCloud solo se lo scegli tu.
 - Chat e token non vengono mai salvati su iCloud.
 - Senza il tuo token nessuno si collega. Puoi cambiarlo in `/xivchat`.
