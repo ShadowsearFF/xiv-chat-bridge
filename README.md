@@ -98,6 +98,17 @@ The app works in English and Italian.
 
 No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with made-up players.
 
+## Coming in version 0.9.13
+
+The new plugin is already here. The new app comes with Apple's approval: until then, the invite installs version 0.9.10.
+
+- **Compare players:** put up to four players from the same fight side by side, or two of your own attempts.
+- **Training:** save a rotation for your job, then follow it live as you fight and see how closely you matched it. XIV Chat never presses a skill for you.
+- **Dashboard:** touch and hold a tile to move, resize or remove it.
+- **Characters:** chat, fights and progress stay separate for each character.
+- **iCloud:** keep the same settings, rotations and fight history on iPhone and iPad. It's off until you turn it on.
+- **New bar:** Training gets its own tab, and the map moves to Adventure.
+
 ## What you need
 
 - A Windows PC running the game through XIVLauncher, with Dalamud on.
@@ -145,6 +156,7 @@ XIV Chat Bridge finds IINACT by itself. The numbers appear when your character j
 **Reading the numbers**
 - Damage over time and shields are estimates. Healing includes overhealing.
 - Limit Breaks are marked in the caster's abilities. They don't count toward DPS or damage percentages.
+- Actions a duty gives you, such as magitek attacks, don't count toward your damage. This needs plugin version 0.9.13.
 - **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and DPS is based on it.
 - In older duties, some bosses may not be recognized.
 - In a cross-world party outside a duty, you only see your own character.
@@ -174,6 +186,9 @@ Coming from an earlier version? Version 0.9.2 creates a new token: copy it from 
 - Chat goes straight from your PC to your device, with no server in between.
 - The app contacts the Lodestone for portraits and Universalis for item prices.
 - Your fight history, ticked activities and followed items stay on your device.
+- From app version 0.9.13, you can turn on iCloud to save them, your settings and your rotations in your private iCloud space.
+- Fight history includes other players' names. You can leave it out of iCloud.
+- Your chat and token are never saved to iCloud.
 - Nobody can connect without your token. You can replace it in `/xivchat`.
 - The connection is encrypted, and your token is never sent over it.
 - Away from home, use a VPN such as [Tailscale](https://tailscale.com).

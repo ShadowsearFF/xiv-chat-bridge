@@ -98,6 +98,17 @@ L'app è in italiano e inglese.
 
 Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarla con giocatori inventati.
 
+## In arrivo con la versione 0.9.13
+
+Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino ad allora l'invito installa la 0.9.10.
+
+- **Confronto:** metti fianco a fianco fino a quattro giocatori dello stesso combattimento, o due tue prove.
+- **Allenamento:** salva una rotation per il tuo job, poi seguila dal vivo mentre combatti e scopri quanto l'hai rispettata. XIV Chat non preme mai una skill al posto tuo.
+- **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo.
+- **Personaggi:** chat, combattimenti e progressi restano divisi per personaggio.
+- **iCloud:** ritrova impostazioni, rotation e storico dei combattimenti su iPhone e iPad. Resta spento finché non lo accendi.
+- **Barra nuova:** Allenamento ha una scheda tutta sua e la mappa passa in Avventura.
+
 ## Cosa serve
 
 - Un PC Windows con il gioco avviato da XIVLauncher e Dalamud attivo.
@@ -145,6 +156,7 @@ XIV Chat Bridge trova IINACT da solo. I numeri compaiono quando il tuo personagg
 **Come leggere i numeri**
 - Danni nel tempo e scudi sono stime. Le cure comprendono quelle in eccesso.
 - La Limit Break compare, segnalata, fra le abilità di chi la lancia. Non conta nel DPS e nelle percentuali dei danni.
+- Le azioni che ti dà l'istanza, come gli attacchi magitek, non contano nei tuoi danni. Serve il plugin 0.9.13.
 - **Durata dell'istanza** comprende tutto. **Tempo di battaglia** conta solo i combattimenti, e il DPS si basa su questo.
 - Nelle istanze più vecchie qualche boss potrebbe non essere riconosciuto.
 - In un gruppo di più mondi, fuori dalle istanze, vedi solo il tuo personaggio.
@@ -174,6 +186,9 @@ Arrivi da una versione precedente? La 0.9.2 crea un token nuovo: copialo una vol
 - La chat passa direttamente dal PC al tuo dispositivo, senza server in mezzo.
 - L'app contatta il Lodestone per i ritratti e Universalis per i prezzi.
 - Storico dei combattimenti, attività spuntate e oggetti seguiti restano sul tuo dispositivo.
+- Dall'app 0.9.13 puoi accendere iCloud per salvarli nel tuo spazio iCloud privato, insieme a impostazioni e rotation.
+- Lo storico comprende i nomi degli altri giocatori. Puoi escluderlo da iCloud.
+- Chat e token non vengono mai salvati su iCloud.
 - Senza il tuo token nessuno si collega. Puoi cambiarlo in `/xivchat`.
 - Il collegamento è cifrato e il token non viene mai trasmesso.
 - Fuori casa usa una VPN come [Tailscale](https://tailscale.com).
