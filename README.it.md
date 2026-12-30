@@ -119,7 +119,7 @@ Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.10.7.zip). Inst
 
 ## Collega l'app
 
-Tutto ciò che leggi qui richiede l'app 0.9.10 e il plugin 0.9.10.6, o versioni successive.
+Tutto ciò che leggi qui richiede l'app 0.9.10 e il plugin 0.9.10.7, o versioni successive.
 
 1. Tieni telefono e PC sulla stessa rete Wi-Fi.
 2. Nel gioco scrivi `/xivchat` e copia il token.
