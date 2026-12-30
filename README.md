@@ -106,7 +106,7 @@ The new plugin is already here. The new app comes with Apple's approval: until t
 - **Training:** save a rotation for your job, then follow it live as you fight and see how closely you matched it. XIV Chat never presses a skill for you.
 - **Dashboard:** touch and hold a tile to move, resize or remove it.
 - **Characters:** chat, fights and progress stay separate for each character.
-- **iCloud:** keep the same settings, rotations and fight history on iPhone and iPad. It's off until you turn it on.
+- **iCloud:** keep the same settings and rotations on iPhone and iPad. It's off until you turn it on, and you choose whether to add your fight history.
 - **New bar:** Training gets its own tab, and the map moves to Adventure.
 
 ## What you need
@@ -185,9 +185,9 @@ Coming from an earlier version? Version 0.9.2 creates a new token: copy it from 
 
 - Chat goes straight from your PC to your device, with no server in between.
 - The app contacts the Lodestone for portraits and Universalis for item prices.
-- Your fight history, ticked activities and followed items stay on your device.
-- From app version 0.9.13, you can turn on iCloud to save them, your settings and your rotations in your private iCloud space.
-- Fight history includes other players' names. You can leave it out of iCloud.
+- Without iCloud, your data stays on your device.
+- From app version 0.9.13, you can turn on iCloud. Your settings, rotations and lists then go to your private iCloud space.
+- Fight history includes other players' names, so it goes to iCloud only if you choose to add it.
 - Your chat and token are never saved to iCloud.
 - Nobody can connect without your token. You can replace it in `/xivchat`.
 - The connection is encrypted, and your token is never sent over it.
