@@ -82,7 +82,7 @@ Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarl
 3. Scrivi `/xlplugins`, apri **Tutti i Plugin**, cerca **XIV Chat Bridge** e installalo.
 4. Se Windows chiede l'accesso alla rete, consenti solo le reti private.
 
-Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.4.zip). Installato a mano, non si aggiorna da solo.
+Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.10.2.zip). Installato a mano, non si aggiorna da solo.
 
 ## Collega l'app
 
