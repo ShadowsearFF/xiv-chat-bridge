@@ -23,7 +23,7 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 
 ## What's new in 0.9.15
 
-App version 0.9.15 is waiting for Apple's approval. Until then, TestFlight installs an earlier version.
+The plugin is already out. In the app, these features arrive with version 0.9.16. Until then, TestFlight installs an earlier version.
 
 - **Game requests:** answer invites, ready checks, duty pops and Yes/No questions without going back to your PC.
 - **Teleport:** see your destinations and their cost in Adventure, or add a tile to your Dashboard. Return is there too.
@@ -39,7 +39,7 @@ App version 0.9.15 is waiting for Apple's approval. Until then, TestFlight insta
 </p>
 
 **How to update**
-1. Update the app in TestFlight.
+1. Update the app in TestFlight when version 0.9.16 appears there.
 2. In game, type `/xlplugins` and update **XIV Chat Bridge**.
 
 Your token and settings stay as they are. If iCloud sync is on, your saved PC addresses now [sync too](#privacy-and-safety).
@@ -173,7 +173,7 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.15.zip). Installed
 1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions.
 2. Open the [XIV Chat invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
 
-App version 0.9.15 is waiting for Apple's approval. Until then, TestFlight installs an earlier version.
+For now, TestFlight installs an earlier version. The features in [What's new](#whats-new-in-0915) arrive with app version 0.9.16.
 
 No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up players.
 
