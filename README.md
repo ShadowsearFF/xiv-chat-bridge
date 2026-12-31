@@ -132,8 +132,6 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.14.1.zip). Install
 1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions.
 2. Open the [XIV Chat invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
 
-App version 0.9.14 is waiting for Apple's approval. Until then, the invite installs 0.9.10, without the newest features.
-
 No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up players.
 
 ### 3. Connect the app
