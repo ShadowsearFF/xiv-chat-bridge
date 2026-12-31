@@ -13,28 +13,51 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
   <img src="images/wide.png" width="100%" alt="Chat with the party and the map next to it, on an open iPhone Duo">
 </p>
 <p>
-  <img src="images/dashboard.png" width="23%" alt="Dashboard with chat, party and friends">
+  <img src="images/dashboard.png" width="23%" alt="Dashboard with Teleport, battle, party and queue">
   <img src="images/battle.png" width="23%" alt="Damage per second for you and your party">
   <img src="images/training.png" width="23%" alt="Training: the next skill, the expected order and yours">
-  <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks and target buttons">
+  <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks, walk and run slider and Macro 99">
 </p>
 
-**[Get started](#get-started)** · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
+**[Get started](#get-started)** · [What's new](#whats-new-in-0915) · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
+
+## What's new in 0.9.15
+
+- **Game requests:** answer invites, ready checks, duty pops and Yes/No questions without going back to your PC.
+- **Teleport:** see your destinations and their cost in Adventure, or add a tile to your Dashboard. Return is there too.
+- **New messages:** each channel shows how many you haven't read, and you can mark them as read.
+- **Saved PCs:** keep several PCs, with one address for home and one for away, and switch with a tap.
+- **Controller:** walk or run without holding the stick, and use your Macro 99 from its own button.
+
+<p>
+  <img src="images/game-request.png" width="23%" alt="A party invite from the game, answered in the app">
+  <img src="images/teleport.png" width="23%" alt="Teleport destinations with their cost">
+  <img src="images/new-messages.png" width="23%" alt="Channels showing how many messages are new">
+  <img src="images/saved-pcs.png" width="23%" alt="A saved PC with one address for home and one for away">
+</p>
+
+**How to update**
+1. Update the app in TestFlight.
+2. In game, type `/xlplugins` and update **XIV Chat Bridge**.
+
+Your token and settings stay as they are. If iCloud sync is on, your saved PC addresses now [sync too](#privacy-and-safety).
 
 ## What you can do
 
 **Home**
-- Build your Dashboard with up to four tiles. Choose from twenty-one, such as chat, Party Finder or free bag space.
+- Build your Dashboard with up to four tiles. Choose from twenty-two, such as chat, Teleport or free bag space.
 - Touch and hold a tile to move, resize or remove it. iPhone, iPhone Duo and iPad each keep their own layout.
 - Keep chat, party and friends one tap away.
 
 <p>
-  <img src="images/duo-dashboard.png" width="48%" alt="Dashboard on an open iPhone Duo">
-  <img src="images/ipad-dashboard.png" width="48%" alt="Dashboard on iPad, with the channels at the side">
+  <img src="images/duo-dashboard.png" width="62%" alt="Dashboard on an open iPhone Duo">
+  <img src="images/ipad-dashboard.png" width="31%" alt="Dashboard on iPad">
 </p>
 
 **Chat**
 - Read and answer every channel, and show only the ones you want.
+- Spot channels with new messages at a glance, and pick up where you left off.
+- Touch and hold a channel to mark it as read or hide its count.
 - Follow Tells as separate conversations, one per person.
 - Search your messages, and answer faster with Quick Replies.
 - Translate messages, or your own reply, right on your device.
@@ -73,17 +96,33 @@ XIV Chat never presses a skill for you.
 - In **Items**, search your bags, Armoury Chest, saddlebag and Retainers.
 - Follow an item to check its market prices. Get an alert when it drops below your limit.
 - In **Map**, see where you are, browse every zone and send a flag to chat.
+- In **Teleport**, pick a destination and see what it costs. Your in-game favorites, homes and Aetheryte Tickets are there too.
+- Use Return, or check how long until it's ready.
 
 **Party and friends**
 - Watch your party's HP and MP, and tap a member to target them.
 - See which friends and Free Company members are online.
 - Keep the map and your party next to the chat on iPad and an open iPhone Duo.
 
+**Game requests**
+- Answer invites, ready checks, duty pops, Yes/No questions and lists from the app.
+- Requests appear in a card while the app is open. Shrink it, or turn it off in **Settings**.
+- If an answer could cost you something, the app asks you to confirm.
+- Trades, prices, quantities and typed answers stay on your PC.
+
 **Controller**
 - Use hotbars, cross hotbars, the Quick Panel, macros and emotes.
 - Move your character and camera, pick targets and jump.
+- Slide to walk or run without holding the stick. Your character stops when you leave the Controller.
+- Run your Macro 99 from its own button, with the name and icon you gave it in game.
+- See your target's HP to one decimal place.
 - Switch the game between gamepad mode and mouse and keyboard mode.
 - Use the trackpad for the game's cursor.
+
+<p>
+  <img src="images/duo-teleport.png" width="62%" alt="Teleport on an open iPhone Duo">
+  <img src="images/ipad-controller.png" width="31%" alt="Controller on iPad">
+</p>
 
 **Alerts and widgets**
 - Get Tells, mentions, duty pops, ready checks and party invites while the app is in the background.
@@ -111,7 +150,7 @@ XIV Chat never presses a skill for you.
 **What you need**
 - A Windows PC running the game through XIVLauncher, with Dalamud on.
 - An iPhone with iOS 27 or an iPad with iPadOS 27, or later.
-- Version 0.9.14 or later of both the app and the plugin.
+- Version 0.9.15 or later of both the app and the plugin.
 
 ### 1. Install the plugin
 
@@ -143,6 +182,11 @@ No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up 
 5. Pick your PC, enter the token and tap **Connect**.
 
 Already past the first screens? Open **Settings** and tap **Connect Your PC**.
+
+**More than one PC, or more than one place?** Open **Settings** and tap **Change PC**.
+- To save another PC, look under **Add a PC**. Each PC has its own token.
+- To use the same PC at home and away, tap **Edit**, then **Add an Address**. The token stays the same.
+- Tap an address to switch to it. If it doesn't answer, the app tries that PC's other addresses.
 
 ### 4. Set up IINACT (optional)
 
@@ -210,8 +254,9 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 
 **iCloud sync**
 - It's off until you turn it on. Your preferences, rotations, lists and alert words then go to your private iCloud space.
+- Your saved PCs sync too, with their names, addresses and ports. Tokens don't: enter each one once on every device.
 - Battle history includes other players' names, so it syncs only if you choose to add it.
-- Your chat, token and training attempts never sync.
+- Your chat and training attempts never sync.
 - To remove synced data, open **iCloud** in Settings and tap **Delete Data from iCloud**.
 
 ## Problems?
@@ -227,6 +272,10 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 **A fight is missing its details.** Tap **Refresh** in Battle.
 
 **The controls don't respond.** Type `/xivchat` and check that **Phone control** is on. If the sticks do nothing, turn on the gamepad in the game's System Configuration. The trackpad needs the game window in front.
+
+**Game requests don't appear.** In **Settings**, check that **Show in the App** is on under **Game Requests**. In `/xivchat`, turn on **Phone control** and **Answers to game prompts**.
+
+**Teleport is off.** Type `/xivchat` and turn on **Phone control**.
 
 **Retainer times are missing.** Open a summoning bell once in game.
 

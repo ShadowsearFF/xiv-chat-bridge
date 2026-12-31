@@ -13,28 +13,51 @@ XIV Chat porta su iPhone e iPad la chat di Final Fantasy XIV, insieme a gruppo, 
   <img src="images/wide.png" width="100%" alt="Chat con gruppo e mappa accanto, su iPhone Duo aperto">
 </p>
 <p>
-  <img src="images/dashboard.png" width="23%" alt="Dashboard con chat, gruppo e amici">
+  <img src="images/dashboard.png" width="23%" alt="Dashboard con Teleport, battaglia, gruppo e coda">
   <img src="images/battle.png" width="23%" alt="Danni al secondo tuoi e del gruppo">
   <img src="images/training.png" width="23%" alt="Allenamento: la prossima skill, l'ordine previsto e il tuo">
-  <img src="images/controls.png" width="23%" alt="Controller con cross hotbar, levette e pulsanti del bersaglio">
+  <img src="images/controls.png" width="23%" alt="Controller con cross hotbar, levette, cursore per camminare o correre e Macro 99">
 </p>
 
-**[Per iniziare](#per-iniziare)** · [Funzioni](#cosa-puoi-fare) · [IINACT](#4-configura-iinact-facoltativo) · [Privacy](#privacy-e-sicurezza) · [Problemi](#problemi) · [Crediti](#crediti)
+**[Per iniziare](#per-iniziare)** · [Novità](#novità-della-0915) · [Funzioni](#cosa-puoi-fare) · [IINACT](#4-configura-iinact-facoltativo) · [Privacy](#privacy-e-sicurezza) · [Problemi](#problemi) · [Crediti](#crediti)
+
+## Novità della 0.9.15
+
+- **Richieste del gioco:** rispondi a inviti, ready check, Duty pronti e domande Sì/No senza tornare al PC.
+- **Teleport:** trovi destinazioni e costi in Avventura, o in un riquadro della Dashboard. C'è anche Return.
+- **Messaggi nuovi:** ogni canale mostra quanti ne hai da leggere, e puoi segnarli come letti.
+- **PC salvati:** tieni più PC, con un indirizzo per casa e uno per fuori, e cambia con un tocco.
+- **Controller:** cammina o corri senza tenere la levetta, e usa la Macro 99 da un tasto tutto suo.
+
+<p>
+  <img src="images/game-request.png" width="23%" alt="Un invito in gruppo del gioco, a cui si risponde dall'app">
+  <img src="images/teleport.png" width="23%" alt="Destinazioni di Teleport con i costi">
+  <img src="images/new-messages.png" width="23%" alt="Canali con il numero di messaggi nuovi">
+  <img src="images/saved-pcs.png" width="23%" alt="Un PC salvato, con un indirizzo per casa e uno per fuori">
+</p>
+
+**Come aggiornare**
+1. Aggiorna l'app da TestFlight.
+2. Nel gioco scrivi `/xlplugins` e aggiorna **XIV Chat Bridge**.
+
+Token e impostazioni restano come sono. Se la sincronizzazione con iCloud è accesa, ora [comprende](#privacy-e-sicurezza) anche gli indirizzi dei PC salvati.
 
 ## Cosa puoi fare
 
 **Home**
-- Componi la Dashboard con un massimo di quattro riquadri. Ne trovi ventuno, come chat, Party Finder o spazio nelle borse.
+- Componi la Dashboard con un massimo di quattro riquadri. Ne trovi ventidue, come chat, Teleport o spazio nelle borse.
 - Tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo. iPhone, iPhone Duo e iPad hanno ognuno la propria disposizione.
 - Tieni chat, gruppo e amici a un tocco di distanza.
 
 <p>
-  <img src="images/duo-dashboard.png" width="48%" alt="Dashboard su iPhone Duo aperto">
-  <img src="images/ipad-dashboard.png" width="48%" alt="Dashboard su iPad, con i canali di lato">
+  <img src="images/duo-dashboard.png" width="62%" alt="Dashboard su iPhone Duo aperto">
+  <img src="images/ipad-dashboard.png" width="31%" alt="Dashboard su iPad">
 </p>
 
 **Chat**
 - Leggi e rispondi in tutti i canali, o mostra solo quelli che vuoi.
+- Riconosci subito i canali con messaggi nuovi e riprendi dal punto giusto.
+- Tieni premuto un canale per segnarlo come letto o nasconderne il numero.
 - Segui i Tell come conversazioni separate, una per persona.
 - Cerca nei messaggi e rispondi in fretta con le Risposte rapide.
 - Traduci i messaggi, o la tua risposta, direttamente sul dispositivo.
@@ -73,17 +96,33 @@ XIV Chat non preme mai una skill al posto tuo.
 - In **Oggetti** cerca in borse, armeria, sella e Retainers.
 - Segui un oggetto per vederne i prezzi sul mercato. Ricevi un avviso quando scende sotto la tua soglia.
 - In **Mappa** vedi dove sei, sfoglia ogni zona e manda un segnalino in chat.
+- In **Teleport** scegli una destinazione e vedi quanto costa. Trovi anche i preferiti del gioco, le case e gli Aetheryte Ticket.
+- Usa Return, o controlla quanto manca perché sia pronto.
 
 **Gruppo e amici**
 - Segui HP e MP del gruppo e tocca un membro per prenderlo di mira.
 - Vedi quali amici e membri della Free Company sono online.
 - Tieni mappa e gruppo accanto alla chat su iPad e iPhone Duo aperto.
 
+**Richieste del gioco**
+- Rispondi dall'app a inviti, ready check, Duty pronti, domande Sì/No ed elenchi.
+- Le richieste compaiono in un riquadro mentre l'app è aperta. Puoi ridurlo, o spegnerlo in **Impostazioni**.
+- Se una risposta può farti perdere qualcosa, l'app chiede conferma.
+- Scambi, prezzi, quantità e risposte da scrivere restano sul PC.
+
 **Controller**
 - Usa hotbar, cross hotbar, Quick Panel, macro ed emote.
 - Muovi personaggio e telecamera, scegli i bersagli e salta.
+- Cammina o corri con un cursore, senza tenere la levetta. Il personaggio si ferma quando esci dal Controller.
+- Usa la Macro 99 da un tasto tutto suo, con il nome e l'icona che le hai dato nel gioco.
+- Leggi gli HP del bersaglio con un decimale.
 - Passa nel gioco dalla modalità gamepad a quella mouse e tastiera, e viceversa.
 - Usa il trackpad per il cursore del gioco.
+
+<p>
+  <img src="images/duo-teleport.png" width="62%" alt="Teleport su iPhone Duo aperto">
+  <img src="images/ipad-controller.png" width="31%" alt="Controller su iPad">
+</p>
 
 **Avvisi e widget**
 - Ricevi Tell, menzioni, Duty pronti, ready check e inviti anche con l'app in background.
@@ -111,7 +150,7 @@ XIV Chat non preme mai una skill al posto tuo.
 **Cosa serve**
 - Un PC Windows con il gioco avviato da XIVLauncher e Dalamud attivo.
 - Un iPhone con iOS 27 o un iPad con iPadOS 27, o versioni successive.
-- La versione 0.9.14 o successiva sia dell'app sia del plugin.
+- La versione 0.9.15 o successiva sia dell'app sia del plugin.
 
 ### 1. Installa il plugin
 
@@ -143,6 +182,11 @@ Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarl
 5. Scegli il PC, inserisci il token e tocca **Collega**.
 
 Hai già superato le prime schermate? Apri **Impostazioni** e tocca **Collega il PC**.
+
+**Hai più PC, o giochi da più luoghi?** Apri **Impostazioni** e tocca **Cambia PC**.
+- Per salvare un altro PC, guarda in **Aggiungi un PC**. Ogni PC ha il suo token.
+- Per usare lo stesso PC a casa e fuori, tocca **Modifica** e poi **Aggiungi un indirizzo**. Il token resta lo stesso.
+- Tocca un indirizzo per usarlo. Se non risponde, l'app prova gli altri dello stesso PC.
 
 ### 4. Configura IINACT (facoltativo)
 
@@ -210,8 +254,9 @@ TestFlight aggiorna l'app. Dalamud trova da solo le nuove versioni del plugin. P
 
 **La sincronizzazione con iCloud**
 - Resta spenta finché non la accendi. Preferenze, rotation, elenchi e parole per gli avvisi vanno allora nel tuo spazio iCloud privato.
+- Si sincronizzano anche i PC salvati, con nomi, indirizzi e porte. I token no: li scrivi una volta su ogni dispositivo.
 - Lo storico dei combattimenti comprende i nomi degli altri giocatori: si sincronizza solo se lo scegli tu.
-- Chat, token e prove di allenamento non si sincronizzano mai.
+- Chat e prove di allenamento non si sincronizzano mai.
 - Per togliere i dati sincronizzati, apri **iCloud** nelle Impostazioni e tocca **Elimina i dati da iCloud**.
 
 ## Problemi?
@@ -227,6 +272,10 @@ TestFlight aggiorna l'app. Dalamud trova da solo le nuove versioni del plugin. P
 **Mancano i dettagli di un combattimento.** Tocca **Aggiorna** in Battaglia.
 
 **I comandi non rispondono.** Scrivi `/xivchat` e controlla che **Controllo dal telefono** sia attivo. Se le levette non fanno niente, attiva il gamepad nella Configurazione di sistema del gioco. Il trackpad richiede la finestra del gioco in primo piano.
+
+**Le richieste del gioco non compaiono.** In **Impostazioni** controlla che **Mostra nell'app** sia acceso, sotto **Richieste del gioco**. In `/xivchat` attiva **Controllo dal telefono** e **Risposta alle richieste del gioco**.
+
+**Teleport è spento.** Scrivi `/xivchat` e attiva **Controllo dal telefono**.
 
 **Mancano i tempi dei Retainers.** Apri una volta il campanello nel gioco.
 
