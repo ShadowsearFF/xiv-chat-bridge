@@ -125,7 +125,7 @@ XIV Chat never presses a skill for you.
 3. Type `/xlplugins`, open **All Plugins**, search for **XIV Chat Bridge** and install it.
 4. If Windows asks about network access, allow private networks only.
 
-Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.14.1.zip). Installed by hand, it won't update itself.
+Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.15.zip). Installed by hand, it won't update itself.
 
 ### 2. Install the app
 
