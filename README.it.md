@@ -19,7 +19,21 @@ XIV Chat porta su iPhone e iPad la chat di Final Fantasy XIV, insieme a gruppo, 
   <img src="images/controls.png" width="23%" alt="Controller con cross hotbar, levette e pulsanti del bersaglio">
 </p>
 
-**[Per iniziare](#per-iniziare)** · [Funzioni](#cosa-puoi-fare) · [IINACT](#4-configura-iinact-facoltativo) · [Privacy](#privacy-e-sicurezza) · [Problemi](#problemi) · [Crediti](#crediti)
+**[Per iniziare](#per-iniziare)** · [Novità](#novità-della-0915) · [Funzioni](#cosa-puoi-fare) · [IINACT](#4-configura-iinact-facoltativo) · [Privacy](#privacy-e-sicurezza) · [Problemi](#problemi) · [Crediti](#crediti)
+
+## Novità della 0.9.15
+
+- **Richieste del gioco:** rispondi a inviti, ready check, Duty pronti e domande Sì/No senza tornare al PC.
+- **Teleport:** trovi destinazioni e costi in Avventura, o in un riquadro della Dashboard. C'è anche Return.
+- **Messaggi nuovi:** ogni canale mostra quanti ne hai da leggere, e puoi segnarli come letti.
+- **PC salvati:** tieni più PC, con un indirizzo per casa e uno per fuori, e cambia con un tocco.
+- **Controller:** cammina o corri senza tenere la levetta, e usa la Macro 99 da un tasto tutto suo.
+
+**Come aggiornare**
+1. Aggiorna l'app da TestFlight.
+2. Nel gioco scrivi `/xlplugins` e aggiorna **XIV Chat Bridge**.
+
+Token e impostazioni restano come sono. Se la sincronizzazione con iCloud è accesa, ora [comprende](#privacy-e-sicurezza) anche gli indirizzi dei PC salvati.
 
 ## Cosa puoi fare
 

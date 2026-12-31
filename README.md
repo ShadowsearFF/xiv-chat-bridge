@@ -19,7 +19,21 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
   <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks and target buttons">
 </p>
 
-**[Get started](#get-started)** · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
+**[Get started](#get-started)** · [What's new](#whats-new-in-0915) · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
+
+## What's new in 0.9.15
+
+- **Game requests:** answer invites, ready checks, duty pops and Yes/No questions without going back to your PC.
+- **Teleport:** see your destinations and their cost in Adventure, or add a tile to your Dashboard. Return is there too.
+- **New messages:** each channel shows how many you haven't read, and you can mark them as read.
+- **Saved PCs:** keep several PCs, with one address for home and one for away, and switch with a tap.
+- **Controller:** walk or run without holding the stick, and use your Macro 99 from its own button.
+
+**How to update**
+1. Update the app in TestFlight.
+2. In game, type `/xlplugins` and update **XIV Chat Bridge**.
+
+Your token and settings stay as they are. If iCloud sync is on, your saved PC addresses now [sync too](#privacy-and-safety).
 
 ## What you can do
 
