@@ -3,9 +3,10 @@
     "Author":  "ShadowsearFF",
     "Name":  "XIV Chat Bridge",
     "InternalName":  "XIVChatBridge",
-    "AssemblyVersion":  "0.9.14.3",
+    "AssemblyVersion":  "0.9.15.0",
     "Punchline":  "Game chat, controls and fight stats on your iPhone or iPad.",
-    "Description":  "Connects the game to the XIV Chat app over your home network or VPN: chat, hotbars, maps, Duty Finder and more.\nFight stats and rotation training also need the IINACT plugin.\nType /xivchat to see the address and token.",
+    "Description":  "Connects the game to the XIV Chat app over your home network or VPN: chat, hotbars, maps, Duty Finder, Teleport and more.\nFight stats and rotation training also need the IINACT plugin.\nType /xivchat to see the address and token.",
+    "Changelog":  "- Answer game prompts from the app: invites, confirmations, ready checks, duty pops and choice lists.\n- Teleport and Return from the app, with costs, favorites, estates, aetheryte tickets and the Return cooldown.\n- The plugin presses a button or teleports only after you tap in the app.\n- You can turn off answers to game prompts in /xivchat.\n- Removed the camera speed setting, which had no effect.",
     "ApplicableVersion":  "any",
     "RepoUrl":  "https://github.com/ShadowsearFF/xiv-chat-bridge",
     "Tags":  [
@@ -19,8 +20,8 @@
     "LoadPriority":  0,
     "IconUrl":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/images/icon.png",
     "AcceptsFeedback":  false,
-    "LastUpdate":  1798727472,
-    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.14.3.zip",
-    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.14.3.zip"
+    "LastUpdate":  1798735012,
+    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.15.zip",
+    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.15.zip"
 }
 ]
