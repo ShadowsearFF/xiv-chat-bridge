@@ -13,10 +13,10 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
   <img src="images/wide.png" width="100%" alt="Chat with the party and the map next to it, on an open iPhone Duo">
 </p>
 <p>
-  <img src="images/dashboard.png" width="23%" alt="Dashboard with chat, party and friends">
+  <img src="images/dashboard.png" width="23%" alt="Dashboard with Teleport, battle, party and queue">
   <img src="images/battle.png" width="23%" alt="Damage per second for you and your party">
   <img src="images/training.png" width="23%" alt="Training: the next skill, the expected order and yours">
-  <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks and target buttons">
+  <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks, walk and run slider and Macro 99">
 </p>
 
 **[Get started](#get-started)** · [What's new](#whats-new-in-0915) · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
@@ -28,6 +28,13 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 - **New messages:** each channel shows how many you haven't read, and you can mark them as read.
 - **Saved PCs:** keep several PCs, with one address for home and one for away, and switch with a tap.
 - **Controller:** walk or run without holding the stick, and use your Macro 99 from its own button.
+
+<p>
+  <img src="images/game-request.png" width="23%" alt="A party invite from the game, answered in the app">
+  <img src="images/teleport.png" width="23%" alt="Teleport destinations with their cost">
+  <img src="images/new-messages.png" width="23%" alt="Channels showing how many messages are new">
+  <img src="images/saved-pcs.png" width="23%" alt="A saved PC with one address for home and one for away">
+</p>
 
 **How to update**
 1. Update the app in TestFlight.
@@ -43,8 +50,8 @@ Your token and settings stay as they are. If iCloud sync is on, your saved PC ad
 - Keep chat, party and friends one tap away.
 
 <p>
-  <img src="images/duo-dashboard.png" width="48%" alt="Dashboard on an open iPhone Duo">
-  <img src="images/ipad-dashboard.png" width="48%" alt="Dashboard on iPad, with the channels at the side">
+  <img src="images/duo-dashboard.png" width="62%" alt="Dashboard on an open iPhone Duo">
+  <img src="images/ipad-dashboard.png" width="31%" alt="Dashboard on iPad">
 </p>
 
 **Chat**
@@ -92,8 +99,6 @@ XIV Chat never presses a skill for you.
 - In **Teleport**, pick a destination and see what it costs. Your in-game favorites, homes and Aetheryte Tickets are there too.
 - Use Return, or check how long until it's ready.
 
-<!-- 0.9.15: add teleport.png and game-request.png here -->
-
 **Party and friends**
 - Watch your party's HP and MP, and tap a member to target them.
 - See which friends and Free Company members are online.
@@ -113,6 +118,11 @@ XIV Chat never presses a skill for you.
 - See your target's HP to one decimal place.
 - Switch the game between gamepad mode and mouse and keyboard mode.
 - Use the trackpad for the game's cursor.
+
+<p>
+  <img src="images/duo-teleport.png" width="62%" alt="Teleport on an open iPhone Duo">
+  <img src="images/ipad-controller.png" width="31%" alt="Controller on iPad">
+</p>
 
 **Alerts and widgets**
 - Get Tells, mentions, duty pops, ready checks and party invites while the app is in the background.
@@ -263,7 +273,7 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 
 **The controls don't respond.** Type `/xivchat` and check that **Phone control** is on. If the sticks do nothing, turn on the gamepad in the game's System Configuration. The trackpad needs the game window in front.
 
-**Game requests don't appear.** In **Settings**, check that **Show in the app** is on under **Game requests**. In `/xivchat`, turn on **Phone control** and **Answers to game prompts**.
+**Game requests don't appear.** In **Settings**, check that **Show in the App** is on under **Game Requests**. In `/xivchat`, turn on **Phone control** and **Answers to game prompts**.
 
 **Teleport is off.** Type `/xivchat` and turn on **Phone control**.
 

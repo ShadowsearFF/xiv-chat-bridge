@@ -13,10 +13,10 @@ XIV Chat porta su iPhone e iPad la chat di Final Fantasy XIV, insieme a gruppo, 
   <img src="images/wide.png" width="100%" alt="Chat con gruppo e mappa accanto, su iPhone Duo aperto">
 </p>
 <p>
-  <img src="images/dashboard.png" width="23%" alt="Dashboard con chat, gruppo e amici">
+  <img src="images/dashboard.png" width="23%" alt="Dashboard con Teleport, battaglia, gruppo e coda">
   <img src="images/battle.png" width="23%" alt="Danni al secondo tuoi e del gruppo">
   <img src="images/training.png" width="23%" alt="Allenamento: la prossima skill, l'ordine previsto e il tuo">
-  <img src="images/controls.png" width="23%" alt="Controller con cross hotbar, levette e pulsanti del bersaglio">
+  <img src="images/controls.png" width="23%" alt="Controller con cross hotbar, levette, cursore per camminare o correre e Macro 99">
 </p>
 
 **[Per iniziare](#per-iniziare)** · [Novità](#novità-della-0915) · [Funzioni](#cosa-puoi-fare) · [IINACT](#4-configura-iinact-facoltativo) · [Privacy](#privacy-e-sicurezza) · [Problemi](#problemi) · [Crediti](#crediti)
@@ -28,6 +28,13 @@ XIV Chat porta su iPhone e iPad la chat di Final Fantasy XIV, insieme a gruppo, 
 - **Messaggi nuovi:** ogni canale mostra quanti ne hai da leggere, e puoi segnarli come letti.
 - **PC salvati:** tieni più PC, con un indirizzo per casa e uno per fuori, e cambia con un tocco.
 - **Controller:** cammina o corri senza tenere la levetta, e usa la Macro 99 da un tasto tutto suo.
+
+<p>
+  <img src="images/game-request.png" width="23%" alt="Un invito in gruppo del gioco, a cui si risponde dall'app">
+  <img src="images/teleport.png" width="23%" alt="Destinazioni di Teleport con i costi">
+  <img src="images/new-messages.png" width="23%" alt="Canali con il numero di messaggi nuovi">
+  <img src="images/saved-pcs.png" width="23%" alt="Un PC salvato, con un indirizzo per casa e uno per fuori">
+</p>
 
 **Come aggiornare**
 1. Aggiorna l'app da TestFlight.
@@ -43,8 +50,8 @@ Token e impostazioni restano come sono. Se la sincronizzazione con iCloud è acc
 - Tieni chat, gruppo e amici a un tocco di distanza.
 
 <p>
-  <img src="images/duo-dashboard.png" width="48%" alt="Dashboard su iPhone Duo aperto">
-  <img src="images/ipad-dashboard.png" width="48%" alt="Dashboard su iPad, con i canali di lato">
+  <img src="images/duo-dashboard.png" width="62%" alt="Dashboard su iPhone Duo aperto">
+  <img src="images/ipad-dashboard.png" width="31%" alt="Dashboard su iPad">
 </p>
 
 **Chat**
@@ -92,8 +99,6 @@ XIV Chat non preme mai una skill al posto tuo.
 - In **Teleport** scegli una destinazione e vedi quanto costa. Trovi anche i preferiti del gioco, le case e gli Aetheryte Ticket.
 - Usa Return, o controlla quanto manca perché sia pronto.
 
-<!-- 0.9.15: add teleport.png and game-request.png here -->
-
 **Gruppo e amici**
 - Segui HP e MP del gruppo e tocca un membro per prenderlo di mira.
 - Vedi quali amici e membri della Free Company sono online.
@@ -113,6 +118,11 @@ XIV Chat non preme mai una skill al posto tuo.
 - Leggi gli HP del bersaglio con un decimale.
 - Passa nel gioco dalla modalità gamepad a quella mouse e tastiera, e viceversa.
 - Usa il trackpad per il cursore del gioco.
+
+<p>
+  <img src="images/duo-teleport.png" width="62%" alt="Teleport su iPhone Duo aperto">
+  <img src="images/ipad-controller.png" width="31%" alt="Controller su iPad">
+</p>
 
 **Avvisi e widget**
 - Ricevi Tell, menzioni, Duty pronti, ready check e inviti anche con l'app in background.
