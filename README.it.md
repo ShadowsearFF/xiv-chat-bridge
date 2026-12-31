@@ -62,11 +62,11 @@ Battaglia parte spenta e richiede un altro plugin: [configura IINACT](#configura
 Un audio muto tiene l'app collegata in background. Per fermarlo, spegni **Resta connesso in background**.
 
 **Avventura**
-- Iscriviti a una Roulette o fino a cinque Duty, con opzioni come Unrestricted Party.
+- Iscriviti a una Roulette o fino a cinque Duty, con opzioni come Party non sincronizzato.
 - Sfoglia il Party Finder, unisciti a un gruppo o linkalo in chat.
 - Nel **Diario** spunta le attività di ogni giorno e ogni settimana, con il tempo che manca al reset.
 - In **Oggetti** cerca in borse, armeria, sella e Retainers.
-- Sempre da qui segui un oggetto: ne vedi i prezzi e ricevi un avviso quando scende sotto quello che scegli.
+- Segui un oggetto per vederne i prezzi sul mercato e ricevere un avviso quando scende sotto la soglia che scegli.
 - Metti coda, Retainers e reset nella schermata Home con un widget.
 
 **Persone e mappa**
@@ -79,7 +79,7 @@ Un audio muto tiene l'app collegata in background. Per fermarlo, spegni **Resta 
 **Controller**
 - Usa hotbar, cross hotbar, Quick Panel, macro ed emote.
 - Muovi personaggio e telecamera, scegli i bersagli e salta.
-- Passa dalla modalità gamepad a quella mouse e tastiera nel gioco.
+- Passa nel gioco dalla modalità gamepad a quella mouse e tastiera, e viceversa.
 - Usa il trackpad per il cursore, con la finestra del gioco in primo piano.
 - Fai Logout o chiudi il gioco.
 
@@ -103,9 +103,9 @@ Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarl
 Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino ad allora l'invito installa la 0.9.10.
 
 - **Confronto:** metti fianco a fianco fino a quattro giocatori dello stesso combattimento, o due tue prove.
-- **Allenamento:** componi una rotation per il tuo job, o registrala dal gioco su uno striking dummy. Poi seguila dal vivo e scopri quanto l'hai rispettata. Richiede [IINACT](#configura-iinact) e non preme mai una skill al posto tuo.
+- **Allenamento:** componi una rotation per il tuo job, o registrala dal gioco su uno striking dummy. Poi seguila dal vivo e scopri quanto l'hai rispettata. Allenamento richiede [IINACT](#configura-iinact). XIV Chat non preme mai una skill al posto tuo.
 - **Posizioni:** il riepilogo di Battaglia mostra quelle prese e sbagliate, solo del tuo personaggio.
-- **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo. C'è anche il nuovo riquadro Allenamento. iPhone, iPhone Duo e iPad hanno ognuno la propria disposizione.
+- **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo, o aggiungi il nuovo riquadro Allenamento. iPhone, iPhone Duo e iPad hanno ognuno la propria disposizione.
 - **Personaggi:** chat, combattimenti e progressi restano divisi per personaggio.
 - **iCloud:** ritrova preferenze e rotation su tutti i tuoi dispositivi. Resta spento finché non lo accendi, e scegli tu se aggiungere lo storico dei combattimenti.
 - **Schede:** Allenamento ha la sua e la mappa passa in Avventura. Mostra o nascondi Battaglia, Allenamento e Controller dalla prima configurazione o dalle Impostazioni.
@@ -121,7 +121,8 @@ Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino 
 ## Cosa serve
 
 - Un PC Windows con il gioco avviato da XIVLauncher e Dalamud attivo.
-- Un iPhone o iPad con iOS 27 o successivo.
+- Un iPhone con iOS 27 o un iPad con iPadOS 27, o versioni successive.
+- L'app 0.9.10 e il plugin 0.9.10.7, o versioni successive.
 
 ## Installa il plugin
 
@@ -139,9 +140,7 @@ Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.14.1.zip). Inst
 
 ## Collega l'app
 
-Servono l'app 0.9.10 e il plugin 0.9.10.7, o versioni successive.
-
-1. Tieni telefono e PC sulla stessa rete Wi-Fi.
+1. Collega iPhone o iPad alla stessa rete del PC.
 2. Nel gioco scrivi `/xivchat` e copia il token.
 3. Nelle impostazioni dell'app scegli il PC, inserisci il token e tocca **Connetti**.
 
@@ -188,7 +187,7 @@ Dalamud trova da solo le nuove versioni. Per installarle in automatico:
 2. Scegli **Auto-update main repository plugins**.
 3. In **Per-plugin overrides** aggiungi XIV Chat Bridge e scegli **Always update this**.
 
-Arrivi da una versione precedente? La 0.9.2 crea un token nuovo: copialo una volta da `/xivchat` nell'app.
+Aggiorni da una versione prima della 0.9.2? Il token cambia: copia quello nuovo da `/xivchat` nell'app.
 
 ## Privacy e sicurezza
 

@@ -37,7 +37,7 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 
 **Chat**
 - Read and answer every channel, and show only the ones you want.
-- Follow each tell as its own conversation.
+- Follow tells as separate conversations, one per person.
 - Search your messages, and answer faster with Quick Replies.
 - Translate messages, or your own reply, right on your device.
 - Tap a name to send a tell, invite or mute a player.
@@ -79,11 +79,11 @@ Silent audio keeps the app connected in the background. To stop it, turn off **S
 **Controller**
 - Use hotbars, cross hotbars, the Quick Panel, macros and emotes.
 - Move your character and camera, pick targets and jump.
-- Switch the game between gamepad and mouse mode.
+- Switch the game between gamepad mode and mouse and keyboard mode.
 - Use the trackpad for the game's cursor, with the game window in front.
 - Log out or close the game.
 
-**Look**
+**Appearance**
 - Pick one of ten themes inspired by the cities, from Limsa Lominsa to Solution Nine, or one of five plain colors.
 - Turn animations off whenever you like.
 
@@ -103,9 +103,9 @@ No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with mad
 The new plugin is already here. The new app comes with Apple's approval: until then, the invite installs version 0.9.10.
 
 - **Compare players:** put up to four players from the same fight side by side, or two of your own attempts.
-- **Training:** build a rotation for your job, or record it from the game on a striking dummy. Then follow it live and see how closely you matched it. It needs [IINACT](#set-up-iinact), and never presses a skill for you.
+- **Training:** build a rotation for your job, or record it from the game on a striking dummy. Then follow it live and see how closely you matched it. Training needs [IINACT](#set-up-iinact). XIV Chat never presses a skill for you.
 - **Positionals:** the Battle summary shows the ones you hit and missed, for your character only.
-- **Dashboard:** touch and hold a tile to move, resize or remove it. There's a new Training tile too. iPhone, iPhone Duo and iPad each keep their own layout.
+- **Dashboard:** touch and hold a tile to move, resize or remove it, or add the new Training tile. iPhone, iPhone Duo and iPad each keep their own layout.
 - **Characters:** chat, fights and progress stay separate for each character.
 - **iCloud:** share your preferences and rotations across your devices. It's off until you turn it on, and you choose whether to add your battle history.
 - **Tabs:** Training gets its own, and the map moves to Adventure. Show or hide Battle, Training and Controller during setup or in Settings.
@@ -121,7 +121,8 @@ The new plugin is already here. The new app comes with Apple's approval: until t
 ## What you need
 
 - A Windows PC running the game through XIVLauncher, with Dalamud on.
-- An iPhone or iPad with iOS 27 or later.
+- An iPhone with iOS 27 or an iPad with iPadOS 27, or later.
+- App version 0.9.10 and plugin version 0.9.10.7, or later.
 
 ## Install the plugin
 
@@ -139,9 +140,7 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.14.1.zip). Install
 
 ## Connect the app
 
-You need app version 0.9.10 and plugin version 0.9.10.7, or later.
-
-1. Put your phone and PC on the same Wi-Fi.
+1. Connect your iPhone or iPad to the same network as your PC.
 2. In game, type `/xivchat` and copy the token.
 3. In the app's settings, pick your PC, enter the token and tap **Connect**.
 
@@ -188,7 +187,7 @@ Dalamud finds new versions on its own. To install them automatically:
 2. Choose **Auto-update main repository plugins**.
 3. Under **Per-plugin overrides**, add XIV Chat Bridge and pick **Always update this**.
 
-Coming from an earlier version? Version 0.9.2 creates a new token: copy it from `/xivchat` into the app once.
+Updating from a version before 0.9.2? Your token changes: copy the new one from `/xivchat` into the app.
 
 ## Privacy and safety
 
