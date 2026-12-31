@@ -9,31 +9,29 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 > [!WARNING]
 > Dalamud and third-party plugins break Square Enix's Terms of Service. Use them at your own risk.
 
-## Get it
-
-**Plugin:** add this address in Dalamud, then [follow the steps](#install-the-plugin).
-
-```
-https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
-```
-
-**App:** first, install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions. Then open the [XIV Chat invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
-
 <p>
   <img src="images/wide.png" width="100%" alt="Chat with the party and the map next to it, on an open iPhone Duo">
 </p>
 <p>
-  <img src="images/dashboard.png" width="23%" alt="Dashboard with chat, party and battle tiles">
+  <img src="images/dashboard.png" width="23%" alt="Dashboard with chat, party and friends">
   <img src="images/battle.png" width="23%" alt="Damage per second for you and your party">
-  <img src="images/controller.png" width="23%" alt="Controller with cross hotbar, sticks and target buttons">
-  <img src="images/party-finder.png" width="23%" alt="Party Finder listings with open roles">
+  <img src="images/training.png" width="23%" alt="Training: the next skill, the expected order and yours">
+  <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks and target buttons">
 </p>
+
+**[Get started](#get-started)** · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
 
 ## What you can do
 
 **Home**
-- Build your Dashboard with up to four tiles. Choose from twenty, such as chat, Party Finder or free bag space.
+- Build your Dashboard with up to four tiles. Choose from twenty-one, such as chat, Party Finder or free bag space.
+- Touch and hold a tile to move, resize or remove it. iPhone, iPhone Duo and iPad each keep their own layout.
 - Keep chat, party and friends one tap away.
+
+<p>
+  <img src="images/duo-dashboard.png" width="48%" alt="Dashboard on an open iPhone Duo">
+  <img src="images/ipad-dashboard.png" width="48%" alt="Dashboard on iPad, with the channels at the side">
+</p>
 
 **Chat**
 - Read and answer every channel, and show only the ones you want.
@@ -42,24 +40,31 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 - Translate messages, or your own reply, right on your device.
 - Tap a name to send a Tell, invite or mute a player.
 
-**Battle**
+**Battle** (needs [IINACT](#4-set-up-iinact-optional))
 - See your party's damage, healing and damage taken during the fight.
 - Open a player to see skills, targets, effects and deaths.
-- Go back to past fights by duty, add notes and compare attempts.
-- Review each pull on its own, or open **Whole Instance** in **History** to add them up. Boss fights have a crown.
+- Compare up to four players from one fight, or two of your own attempts.
+- See which positionals you hit and missed. This covers your character only.
+- Go back to past fights by duty, add notes and follow your progress.
+- Review each pull on its own, or open **Whole Instance** in **History** to add them up.
 - Choose **Bosses Only** to leave out trash mobs.
-- Follow your own progress in each duty.
 - Export a fight as an image or a spreadsheet, with other players' names hidden if you like.
 
-Battle starts switched off and needs another plugin: [set up IINACT](#set-up-iinact).
+**Training** (needs [IINACT](#4-set-up-iinact-optional))
+- Build a rotation for your job, with an opener and a cycle.
+- Or record it from the game: use your skills on a striking dummy.
+- Follow it live: the app shows the next skill and marks the ones you swap or skip.
+- See how closely you matched it, with tips for the next attempt.
+- Share a rotation as a file, or import one.
 
-**Alerts**
-- Get Tells, mentions, duty pops, ready checks and party invites while the app is in the background.
-- Choose words that send you an alert when someone writes them.
-- Know when a friend logs in, a Retainer is back or the weekly reset arrives.
-- Follow your queue on the Lock Screen and in the Dynamic Island.
+XIV Chat never presses a skill for you.
 
-Silent audio keeps the app connected in the background. To stop it, turn off **Stay Connected in Background**.
+<p>
+  <img src="images/positionals.png" width="23%" alt="Battle summary with positionals hit and missed">
+  <img src="images/compare.png" width="23%" alt="Damage of two players over time, side by side">
+  <img src="images/record-rotation.png" width="23%" alt="Recording a rotation skill by skill">
+  <img src="images/training-result.png" width="23%" alt="Rotation accuracy after an attempt">
+</p>
 
 **Adventure**
 - Queue for a roulette or up to five duties, with options such as Unrestricted Party.
@@ -67,64 +72,48 @@ Silent audio keeps the app connected in the background. To stop it, turn off **S
 - In the **Journal**, tick off daily and weekly activities, and see the time left until each reset.
 - In **Items**, search your bags, Armoury Chest, saddlebag and Retainers.
 - Follow an item to check its market prices. Get an alert when it drops below your limit.
-- Put your queue, Retainers and resets on the Home Screen with a widget.
+- In **Map**, see where you are, browse every zone and send a flag to chat.
 
-**People and map**
+**Party and friends**
 - Watch your party's HP and MP, and tap a member to target them.
-- See which friends and Free Company members are online, also from the Dashboard.
-- Follow your position on a coordinate grid, and touch any point to read its coordinates.
-- Browse every map and send a flag to chat.
+- See which friends and Free Company members are online.
 - Keep the map and your party next to the chat on iPad and an open iPhone Duo.
 
 **Controller**
 - Use hotbars, cross hotbars, the Quick Panel, macros and emotes.
 - Move your character and camera, pick targets and jump.
 - Switch the game between gamepad mode and mouse and keyboard mode.
-- Use the trackpad for the game's cursor, with the game window in front.
-- Log out or close the game.
+- Use the trackpad for the game's cursor.
 
-**Appearance**
+**Alerts and widgets**
+- Get Tells, mentions, duty pops, ready checks and party invites while the app is in the background.
+- Choose words that send you an alert when someone writes them.
+- Know when a friend logs in, a Retainer is back or the weekly reset arrives.
+- Follow your queue on the Lock Screen and in the Dynamic Island.
+- Put your queue, Retainers and resets on the Home Screen with a widget.
+
+**Make it yours**
 - Pick one of ten city themes, from Limsa Lominsa to Solution Nine, or five plain colors.
-- Turn animations off whenever you like.
+- Hide Battle, Training or Controller if you don't use them.
+- Play several characters? Chat, fights and progress stay separate for each one.
+- Turn on iCloud to share your preferences and rotations across your devices.
+- Use the app in English or Italian.
 
 <p>
+  <img src="images/party-finder.png" width="23%" alt="Party Finder listings with open roles">
   <img src="images/theme-limsa-lominsa.png" width="23%" alt="Limsa Lominsa theme">
   <img src="images/theme-gridania.png" width="23%" alt="Gridania theme">
-  <img src="images/theme-kugane.png" width="23%" alt="Kugane theme">
-  <img src="images/theme-crystarium.png" width="23%" alt="Crystarium theme">
+  <img src="images/dashboard-edit.png" width="23%" alt="Crystarium theme, while editing the Dashboard">
 </p>
 
-The app works in English and Italian.
+## Get started
 
-No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with made-up players.
-
-## Coming in version 0.9.14
-
-The new plugin is already here. The new app comes with Apple's approval: until then, the invite installs version 0.9.10.
-
-- **Compare players:** see up to four players from one fight side by side, or two of your own attempts.
-- **Training:** build a rotation for your job, or record it from the game on a striking dummy. Recording leaves out skills that only move you. Then follow it live and see how closely you matched it. XIV Chat never presses a skill for you.
-- **Positionals:** after a fight, the Battle summary shows the ones you hit and missed. It covers your character only.
-- **Dashboard:** touch and hold a tile to move, resize or remove it, or add the new Training tile. iPhone, iPhone Duo and iPad each keep their own layout.
-- **Characters:** chat, fights and progress stay separate for each character.
-- **iCloud:** share your preferences and rotations across your devices. It's off until you turn it on, and you choose whether to add your battle history.
-- **Tabs:** Training gets its own, and the map moves to Adventure. Show or hide Battle, Training and Controller during setup or in Settings.
-- **Controller:** the Controls tab has hotbars, sticks and targets together. It replaces Hotbar and Move.
-
-<p>
-  <img src="images/positionals.png" width="23%" alt="Battle summary with positionals hit and missed">
-  <img src="images/record-rotation.png" width="23%" alt="Recording a rotation skill by skill">
-  <img src="images/controls.png" width="23%" alt="Controller with the new Controls tab">
-  <img src="images/dashboard-edit.png" width="23%" alt="Dashboard being edited, with the Training tile">
-</p>
-
-## What you need
-
+**What you need**
 - A Windows PC running the game through XIVLauncher, with Dalamud on.
 - An iPhone with iOS 27 or an iPad with iPadOS 27, or later.
-- App version 0.9.10 and plugin version 0.9.10.7, or later.
+- Version 0.9.14 or later of both the app and the plugin.
 
-## Install the plugin
+### 1. Install the plugin
 
 1. In game, type `/xlsettings` and open **Experimental**.
 2. Under **Custom Plugin Repositories**, paste this address, press **+** and save:
@@ -138,15 +127,28 @@ The new plugin is already here. The new app comes with Apple's approval: until t
 
 Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.14.1.zip). Installed by hand, it won't update itself.
 
-## Connect the app
+### 2. Install the app
 
-1. Connect your iPhone or iPad to the same network as your PC.
+1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions.
+2. Open the [XIV Chat invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
+
+App version 0.9.14 is waiting for Apple's approval. Until then, the invite installs 0.9.10, without the newest features.
+
+No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up players.
+
+### 3. Connect the app
+
+1. Start the game and connect your iPhone or iPad to the same network as your PC.
 2. In game, type `/xivchat` and copy the token.
-3. In the app's settings, pick your PC, enter the token and tap **Connect**.
+3. Open the app, choose your tabs and follow the steps to **Set Up Connection**.
+4. If iOS asks, allow access to the local network.
+5. Pick your PC, enter the token and tap **Connect**.
 
-## Set up IINACT
+Already past the first screens? Open **Settings** and tap **Connect Your PC**.
 
-[IINACT](https://github.com/marzent/IINACT) is a separate plugin by marzent. It works out the damage and healing you see in Battle. Training needs it too.
+### 4. Set up IINACT (optional)
+
+[IINACT](https://github.com/marzent/IINACT) is a separate plugin by marzent that reads what happens in your fights. Battle and Training need it. Everything else works without it.
 
 1. In game, type `/xlsettings` and open **Experimental**.
 2. Under **Custom Plugin Repositories**, paste this address, press **+** and save:
@@ -157,55 +159,90 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.14.1.zip). Install
 
 3. Type `/xlplugins`, search for **IINACT** and install it.
 4. Type `/iinact`. The **Status** tab should say **Listening on**.
-5. In the app, open **Battle** and tap **Turn On**.
+5. In the app, open **Battle**. If it's off, tap **Turn On**.
 
 XIV Chat Bridge finds IINACT by itself. The numbers appear when your character joins a fight.
 
-**Reading the numbers**
-- Damage over time and shields are estimates. Healing includes overhealing.
-- Limit Breaks are marked among the caster's skills. They don't count toward damage per second or damage percentages.
-- Actions a duty gives you, such as magitek attacks, don't count toward your damage. This needs plugin version 0.9.14.1.
-- **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and damage per second is based on it.
-- In older duties, some bosses may not be recognized.
-- In a cross-world party outside a duty, you only see your own character.
-
-**The log on your PC**
+**IINACT's log on your PC**
 
 IINACT saves a log in `Documents\IINACT`, and it includes your chat. XIV Chat doesn't need it. To change this, type `/iinact` and open **Parser**:
 - To stop the log, turn off **Write out network log file**.
 - To leave out only the chat, turn off **Include chat and echo messages in log files**.
 
-**Credits**
+### 5. Try your first rotation (optional)
 
-Battle exists thanks to [IINACT](https://github.com/marzent/IINACT) by marzent. IINACT builds on [FFXIV_ACT_Plugin](https://github.com/ravahn/FFXIV_ACT_Plugin) by ravahn and [OverlayPlugin](https://github.com/OverlayPlugin/OverlayPlugin) by RainbowMage, hibiyasleep and ngld. These projects are independent and not affiliated with XIV Chat.
+1. In game, switch to the job you want and stand near a striking dummy.
+2. In the app, open **Training** and tap **Record Rotation**.
+3. Use your skills. Recording starts with the first one and ends after 10 seconds without any.
+4. Tap the last skill of your opener, pick a name and save.
+5. Tap **Start Training** and fight.
+
+Recording leaves out auto-attacks and skills that only move you.
+
+## Reading the numbers
+
+- Damage over time and shields are estimates. Healing includes overhealing.
+- Limit Breaks are marked among the caster's skills. They don't count toward damage per second or damage percentages.
+- Actions a duty gives you, such as magitek attacks, don't count toward your damage.
+- **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and damage per second is based on it.
+- Rotation accuracy looks at the order of your skills, not at the clock.
+- In older duties, some bosses may not be recognized.
+- In a cross-world party outside a duty, you only see your own character.
 
 ## Updates
 
-Dalamud finds new versions on its own. To install them automatically:
+TestFlight updates the app. Dalamud finds new plugin versions on its own. To install them automatically:
 
-1. Open the auto-update settings in `/xlsettings`.
-2. Choose **Auto-update main repository plugins**.
-3. Under **Per-plugin overrides**, add XIV Chat Bridge and pick **Always update this**.
-
-Updating from a version before 0.9.2? Your token changes: copy the new one from `/xivchat` into the app.
+1. Type `/xlsettings` and open **Auto-Updates**.
+2. Under **Per-plugin overrides**, add XIV Chat Bridge and pick **Always update this**.
 
 ## Privacy and safety
 
+**Your connection**
 - Chat goes straight from your PC to your device, with no server in between.
-- The app contacts the Lodestone for portraits and Universalis for item prices.
-- The app keeps your data on your device. If you back up your device to iCloud, the backup includes your saved chat.
-- From app version 0.9.14, you can turn on iCloud sync. Your preferences, rotations, lists and alert words then go to your private iCloud space.
-- Battle history includes other players' names, so it goes to iCloud only if you choose to add it.
-- iCloud sync leaves out your chat, token and training attempts.
-- To remove synced data, open **iCloud** in Settings and tap **Delete Data from iCloud**.
-- Nobody can connect without your token. You can replace it in `/xivchat`.
 - The connection is encrypted, and your token is never sent over it.
-- Away from home, use a VPN such as [Tailscale](https://tailscale.com).
-- Never open the plugin's port on your router.
+- Nobody can connect without your token. Keep it to yourself: it lets people write as you. You can replace it in `/xivchat`.
+- Never open the plugin's port on your router. Away from home, use a VPN such as [Tailscale](https://tailscale.com).
 - Phone control starts switched on. You can turn it off in `/xivchat`.
+
+**Your data**
+- The app keeps your data on your device. If you back up your device to iCloud, the backup includes your saved chat.
+- To clear the chat, open **Settings** and tap **Delete Saved Messages**.
+- The app contacts the Lodestone for portraits and Universalis for item prices.
+
+**iCloud sync**
+- It's off until you turn it on. Your preferences, rotations, lists and alert words then go to your private iCloud space.
+- Battle history includes other players' names, so it syncs only if you choose to add it.
+- Your chat, token and training attempts never sync.
+- To remove synced data, open **iCloud** in Settings and tap **Delete Data from iCloud**.
 
 ## Problems?
 
-[Open an issue](https://github.com/ShadowsearFF/xiv-chat-bridge/issues) and say what happened. Never post your token.
+**The app doesn't find your PC.** Check that the game is running and both devices use the same network. In iOS Settings, let XIV Chat use the local network. You can also type the address and port shown in `/xivchat`.
 
-<sub>Unofficial project, not affiliated with Square Enix. FINAL FANTASY is a trademark of Square Enix Holdings Co., Ltd. [Third-party licenses](THIRD-PARTY-NOTICES.txt)</sub>
+**The token doesn't match.** Copy it again from `/xivchat`.
+
+**Alerts don't arrive.** Allow notifications for XIV Chat in iOS Settings. In the app, keep **Stay Connected in Background** on. It plays silent audio and uses a little more battery.
+
+**Battle or Training stays empty.** Type `/iinact` and check that **Status** says **Listening on**. Data appears in the next fight.
+
+**A fight is missing its details.** Tap **Refresh** in Battle.
+
+**The controls don't respond.** Type `/xivchat` and check that **Phone control** is on. If the sticks do nothing, turn on the gamepad in the game's System Configuration. The trackpad needs the game window in front.
+
+**Retainer times are missing.** Open a summoning bell once in game.
+
+Still stuck? [Open an issue](https://github.com/ShadowsearFF/xiv-chat-bridge/issues) and say what happened. Never post your token.
+
+## Credits
+
+- [IINACT](https://github.com/marzent/IINACT) by marzent makes Battle and Training possible.
+- IINACT builds on [FFXIV_ACT_Plugin](https://github.com/ravahn/FFXIV_ACT_Plugin) by ravahn and [OverlayPlugin](https://github.com/OverlayPlugin/OverlayPlugin) by RainbowMage, hibiyasleep and ngld.
+- [XIVLauncher and Dalamud](https://github.com/goatcorp) by goatcorp run the plugin.
+- [Universalis](https://universalis.app) provides market prices, shared by its players.
+- The app's titles use the [Saira](https://github.com/Omnibus-Type/Saira) typeface by Omnibus-Type.
+- The plugin includes [other open source libraries](THIRD-PARTY-NOTICES.txt).
+
+These projects are independent and not affiliated with XIV Chat.
+
+<sub>Unofficial project, not affiliated with Square Enix. FINAL FANTASY is a trademark of Square Enix Holdings Co., Ltd.</sub>
