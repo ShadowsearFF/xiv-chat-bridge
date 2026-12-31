@@ -23,6 +23,8 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 
 ## What's new in 0.9.15
 
+App version 0.9.15 is waiting for Apple's approval. Until then, TestFlight installs an earlier version.
+
 - **Game requests:** answer invites, ready checks, duty pops and Yes/No questions without going back to your PC.
 - **Teleport:** see your destinations and their cost in Adventure, or add a tile to your Dashboard. Return is there too.
 - **New messages:** each channel shows how many you haven't read, and you can mark them as read.
@@ -170,6 +172,8 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.15.zip). Installed
 
 1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions.
 2. Open the [XIV Chat invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
+
+App version 0.9.15 is waiting for Apple's approval. Until then, TestFlight installs an earlier version.
 
 No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up players.
 
