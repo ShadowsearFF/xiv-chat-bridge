@@ -112,10 +112,10 @@ Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino 
 - **Controller:** la scheda Comandi riunisce hotbar, levette e bersagli, al posto di Hotbar e Muovi.
 
 <p>
-  <img src="images/compare.png" width="23%" alt="Due giocatori a confronto su un grafico dei danni">
-  <img src="images/training.png" width="23%" alt="Allenamento con la prossima skill e la tua sequenza">
-  <img src="images/training-result.png" width="23%" alt="Riepilogo della prova con la fedeltà alla rotation">
-  <img src="images/dashboard-edit.png" width="23%" alt="Riquadri della Dashboard da spostare e ridimensionare">
+  <img src="images/positionals.png" width="23%" alt="Riepilogo di Battaglia con le posizioni giuste e sbagliate">
+  <img src="images/record-rotation.png" width="23%" alt="Registrazione di una rotation, skill dopo skill">
+  <img src="images/controls.png" width="23%" alt="Controller con la nuova scheda Comandi">
+  <img src="images/dashboard-edit.png" width="23%" alt="Dashboard in modifica, con il riquadro Allenamento">
 </p>
 
 ## Cosa serve

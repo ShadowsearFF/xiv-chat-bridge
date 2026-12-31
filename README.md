@@ -112,10 +112,10 @@ The new plugin is already here. The new app comes with Apple's approval: until t
 - **Controller:** the Controls tab has hotbars, sticks and targets together. It replaces Hotbar and Move.
 
 <p>
-  <img src="images/compare.png" width="23%" alt="Two players compared on a damage chart">
-  <img src="images/training.png" width="23%" alt="Training board with the next skill and your sequence">
-  <img src="images/training-result.png" width="23%" alt="Attempt summary with rotation accuracy">
-  <img src="images/dashboard-edit.png" width="23%" alt="Dashboard tiles being moved and resized">
+  <img src="images/positionals.png" width="23%" alt="Battle summary with positionals hit and missed">
+  <img src="images/record-rotation.png" width="23%" alt="Recording a rotation skill by skill">
+  <img src="images/controls.png" width="23%" alt="Controller with the new Controls tab">
+  <img src="images/dashboard-edit.png" width="23%" alt="Dashboard being edited, with the Training tile">
 </p>
 
 ## What you need
