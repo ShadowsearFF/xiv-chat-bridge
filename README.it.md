@@ -109,7 +109,7 @@ Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino 
 - **Personaggi:** chat, combattimenti e progressi restano divisi per personaggio.
 - **iCloud:** ritrova preferenze e rotation su tutti i tuoi dispositivi. Resta spento finché non lo accendi, e scegli tu se aggiungere lo storico dei combattimenti.
 - **Schede:** Allenamento ha la sua e la mappa passa in Avventura. Mostra o nascondi Battaglia, Allenamento e Controller dalla prima configurazione o dalle Impostazioni.
-- **Controller:** Controls sostituisce Hotbar e Muovi.
+- **Controller:** Comandi sostituisce Hotbar e Muovi.
 
 <p>
   <img src="images/compare.png" width="23%" alt="Due giocatori a confronto su un grafico dei danni">
