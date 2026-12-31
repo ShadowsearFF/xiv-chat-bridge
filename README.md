@@ -37,14 +37,14 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 
 **Chat**
 - Read and answer every channel, and show only the ones you want.
-- Follow tells as separate conversations, one per person.
+- Follow Tells as separate conversations, one per person.
 - Search your messages, and answer faster with Quick Replies.
 - Translate messages, or your own reply, right on your device.
-- Tap a name to send a tell, invite or mute a player.
+- Tap a name to send a Tell, invite or mute a player.
 
 **Battle**
 - See your party's damage, healing and damage taken during the fight.
-- Open a player to see abilities, targets, effects and deaths.
+- Open a player to see skills, targets, effects and deaths.
 - Go back to past fights by duty, add notes and compare attempts.
 - Review each pull on its own, or open **Whole Instance** in **History** to add them up. Boss fights have a crown.
 - Choose **Bosses Only** to leave out trash mobs.
@@ -54,7 +54,7 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 Battle starts switched off and needs another plugin: [set up IINACT](#set-up-iinact).
 
 **Alerts**
-- Get tells, mentions, duty pops, ready checks and party invites while the app is in the background.
+- Get Tells, mentions, duty pops, ready checks and party invites while the app is in the background.
 - Choose words that send you an alert when someone writes them.
 - Know when a friend logs in, a Retainer is back or the weekly reset arrives.
 - Follow your queue on the Lock Screen and in the Dynamic Island.
@@ -66,7 +66,7 @@ Silent audio keeps the app connected in the background. To stop it, turn off **S
 - Browse the Party Finder, join a party or link it in chat.
 - In the **Journal**, tick off daily and weekly activities, and see the time left until each reset.
 - In **Items**, search your bags, Armoury Chest, saddlebag and Retainers.
-- Follow an item to check its market prices. Get an alert when it drops below your price.
+- Follow an item to check its market prices. Get an alert when it drops below your limit.
 - Put your queue, Retainers and resets on the Home Screen with a widget.
 
 **People and map**
@@ -163,9 +163,9 @@ XIV Chat Bridge finds IINACT by itself. The numbers appear when your character j
 
 **Reading the numbers**
 - Damage over time and shields are estimates. Healing includes overhealing.
-- Limit Breaks are marked in the caster's abilities. They don't count toward DPS or damage percentages.
+- Limit Breaks are marked among the caster's skills. They don't count toward damage per second or damage percentages.
 - Actions a duty gives you, such as magitek attacks, don't count toward your damage. This needs plugin version 0.9.14.
-- **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and DPS is based on it.
+- **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and damage per second is based on it.
 - In older duties, some bosses may not be recognized.
 - In a cross-world party outside a duty, you only see your own character.
 

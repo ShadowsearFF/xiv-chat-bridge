@@ -44,8 +44,8 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 
 **Battaglia**
 - Vedi danni, cure e danni subiti del gruppo durante il combattimento.
-- Apri un giocatore per vederne abilità, bersagli, effetti e KO.
-- Ritrova i combattimenti passati per istanza, aggiungi note e confronta i tentativi.
+- Apri un giocatore per vederne skill, bersagli, effetti e KO.
+- Ritrova i combattimenti passati per istanza, aggiungi note e confronta le prove.
 - Analizza ogni pull da solo, o apri **Tutta l'istanza** nello **Storico** per sommarli. I boss hanno una corona.
 - Scegli **Solo boss** per escludere i trash mob.
 - Segui i tuoi progressi in ogni istanza.
@@ -59,10 +59,10 @@ Battaglia parte spenta e richiede un altro plugin: [configura IINACT](#configura
 - Scopri quando entra un amico, torna un Retainer o arriva il reset settimanale.
 - Segui la coda sulla schermata di blocco e nella Dynamic Island.
 
-Un audio muto tiene l'app collegata in background. Per fermarlo, spegni **Resta connesso in background**.
+Un audio muto tiene l'app collegata in background. Per fermarlo, spegni **Resta collegato in background**.
 
 **Avventura**
-- Iscriviti a una Roulette o fino a cinque Duty, con opzioni come Party non sincronizzato.
+- Iscriviti a una Roulette o fino a cinque Duty, con opzioni come Gruppo senza restrizioni.
 - Sfoglia il Party Finder, unisciti a un gruppo o linkalo in chat.
 - Nel **Diario** spunta le attività di ogni giorno e ogni settimana, con il tempo che manca al reset.
 - In **Oggetti** cerca in borse, armeria, sella e Retainers.
@@ -163,9 +163,9 @@ XIV Chat Bridge trova IINACT da solo. I numeri compaiono quando il tuo personagg
 
 **Come leggere i numeri**
 - Danni nel tempo e scudi sono stime. Le cure comprendono quelle in eccesso.
-- La Limit Break compare, segnalata, fra le abilità di chi la lancia. Non conta nel DPS e nelle percentuali dei danni.
+- La Limit Break compare, segnalata, fra le skill di chi la lancia. Non conta nei danni al secondo e nelle percentuali dei danni.
 - Le azioni che ti dà l'istanza, come gli attacchi magitek, non contano nei tuoi danni. Serve il plugin 0.9.14.
-- **Durata dell'istanza** comprende tutto. **Tempo di battaglia** conta solo i combattimenti, e il DPS si basa su questo.
+- **Durata dell'istanza** comprende tutto. **Tempo di battaglia** conta solo i combattimenti, e i danni al secondo si basano su questo.
 - Nelle istanze più vecchie qualche boss potrebbe non essere riconosciuto.
 - In un gruppo di più mondi, fuori dalle istanze, vedi solo il tuo personaggio.
 
