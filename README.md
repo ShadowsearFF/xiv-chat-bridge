@@ -24,7 +24,7 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 ## What you can do
 
 **Home**
-- Build your Dashboard with up to four tiles. Choose from twenty-one, such as chat, Party Finder or free bag space.
+- Build your Dashboard with up to four tiles. Choose from twenty-two, such as chat, Teleport or free bag space.
 - Touch and hold a tile to move, resize or remove it. iPhone, iPhone Duo and iPad each keep their own layout.
 - Keep chat, party and friends one tap away.
 
@@ -35,6 +35,8 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 
 **Chat**
 - Read and answer every channel, and show only the ones you want.
+- Spot channels with new messages at a glance, and pick up where you left off.
+- Touch and hold a channel to mark it as read or hide its count.
 - Follow Tells as separate conversations, one per person.
 - Search your messages, and answer faster with Quick Replies.
 - Translate messages, or your own reply, right on your device.
@@ -73,15 +75,28 @@ XIV Chat never presses a skill for you.
 - In **Items**, search your bags, Armoury Chest, saddlebag and Retainers.
 - Follow an item to check its market prices. Get an alert when it drops below your limit.
 - In **Map**, see where you are, browse every zone and send a flag to chat.
+- In **Teleport**, pick a destination and see what it costs. Your in-game favorites, homes and Aetheryte Tickets are there too.
+- Use Return, or check how long until it's ready.
+
+<!-- 0.9.15: add teleport.png and game-request.png here -->
 
 **Party and friends**
 - Watch your party's HP and MP, and tap a member to target them.
 - See which friends and Free Company members are online.
 - Keep the map and your party next to the chat on iPad and an open iPhone Duo.
 
+**Game requests**
+- Answer invites, ready checks, duty pops, Yes/No questions and lists from the app.
+- Requests appear in a card while the app is open. Shrink it, or turn it off in **Settings**.
+- If an answer could cost you something, the app asks you to confirm.
+- Trades, prices, quantities and typed answers stay on your PC.
+
 **Controller**
 - Use hotbars, cross hotbars, the Quick Panel, macros and emotes.
 - Move your character and camera, pick targets and jump.
+- Slide to walk or run without holding the stick. Your character stops when you leave the Controller.
+- Run your Macro 99 from its own button, with the name and icon you gave it in game.
+- See your target's HP to one decimal place.
 - Switch the game between gamepad mode and mouse and keyboard mode.
 - Use the trackpad for the game's cursor.
 
@@ -111,7 +126,7 @@ XIV Chat never presses a skill for you.
 **What you need**
 - A Windows PC running the game through XIVLauncher, with Dalamud on.
 - An iPhone with iOS 27 or an iPad with iPadOS 27, or later.
-- Version 0.9.14 or later of both the app and the plugin.
+- Version 0.9.15 or later of both the app and the plugin.
 
 ### 1. Install the plugin
 
@@ -125,7 +140,7 @@ XIV Chat never presses a skill for you.
 3. Type `/xlplugins`, open **All Plugins**, search for **XIV Chat Bridge** and install it.
 4. If Windows asks about network access, allow private networks only.
 
-Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.14.1.zip). Installed by hand, it won't update itself.
+Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.15.zip). Installed by hand, it won't update itself.
 
 ### 2. Install the app
 
@@ -143,6 +158,11 @@ No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up 
 5. Pick your PC, enter the token and tap **Connect**.
 
 Already past the first screens? Open **Settings** and tap **Connect Your PC**.
+
+**More than one PC, or more than one place?** Open **Settings** and tap **Change PC**.
+- To save another PC, look under **Add a PC**. Each PC has its own token.
+- To use the same PC at home and away, tap **Edit**, then **Add an Address**. The token stays the same.
+- Tap an address to switch to it. If it doesn't answer, the app tries that PC's other addresses.
 
 ### 4. Set up IINACT (optional)
 
@@ -210,8 +230,9 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 
 **iCloud sync**
 - It's off until you turn it on. Your preferences, rotations, lists and alert words then go to your private iCloud space.
+- Your saved PCs sync too, with their names, addresses and ports. Tokens don't: enter each one once on every device.
 - Battle history includes other players' names, so it syncs only if you choose to add it.
-- Your chat, token and training attempts never sync.
+- Your chat and training attempts never sync.
 - To remove synced data, open **iCloud** in Settings and tap **Delete Data from iCloud**.
 
 ## Problems?
@@ -227,6 +248,10 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 **A fight is missing its details.** Tap **Refresh** in Battle.
 
 **The controls don't respond.** Type `/xivchat` and check that **Phone control** is on. If the sticks do nothing, turn on the gamepad in the game's System Configuration. The trackpad needs the game window in front.
+
+**Game requests don't appear.** In **Settings**, check that **Show in the app** is on under **Game requests**. In `/xivchat`, turn on **Phone control** and **Answers to game prompts**.
+
+**Teleport is off.** Type `/xivchat` and turn on **Phone control**.
 
 **Retainer times are missing.** Open a summoning bell once in game.
 
