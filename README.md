@@ -103,11 +103,13 @@ No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with mad
 The new plugin is already here. The new app comes with Apple's approval: until then, the invite installs version 0.9.10.
 
 - **Compare players:** put up to four players from the same fight side by side, or two of your own attempts.
-- **Training:** save a rotation for your job, then follow it live as you fight and see how closely you matched it. XIV Chat never presses a skill for you.
-- **Dashboard:** touch and hold a tile to move, resize or remove it. iPhone, iPhone Duo and iPad each keep their own layout.
+- **Training:** build a rotation for your job, or record it from the game on a striking dummy. Then follow it live and see how closely you matched it. It needs [IINACT](#set-up-iinact), and never presses a skill for you.
+- **Positionals:** the Battle summary shows the ones you hit and missed, for your character only.
+- **Dashboard:** touch and hold a tile to move, resize or remove it. There's a new Training tile too. iPhone, iPhone Duo and iPad each keep their own layout.
 - **Characters:** chat, fights and progress stay separate for each character.
 - **iCloud:** share your preferences and rotations across your devices. It's off until you turn it on, and you choose whether to add your battle history.
-- **New bar:** Training gets its own tab, and the map moves to Adventure.
+- **Tabs:** Training gets its own, and the map moves to Adventure. Show or hide Battle, Training and Controller during setup or in Settings.
+- **Controller:** Controls replaces Hotbar and Move.
 
 <p>
   <img src="images/compare.png" width="23%" alt="Two players compared on a damage chart">
@@ -137,7 +139,7 @@ Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.14.1.zip). Install
 
 ## Connect the app
 
-Everything on this page needs app version 0.9.10 and plugin version 0.9.10.7, or later.
+You need app version 0.9.10 and plugin version 0.9.10.7, or later.
 
 1. Put your phone and PC on the same Wi-Fi.
 2. In game, type `/xivchat` and copy the token.
@@ -195,7 +197,7 @@ Coming from an earlier version? Version 0.9.2 creates a new token: copy it from 
 - Without iCloud, your data stays on your device.
 - From app version 0.9.13, you can turn on iCloud. Your preferences, rotations and lists then go to your private iCloud space.
 - Battle history includes other players' names, so it goes to iCloud only if you choose to add it.
-- Your chat and token are never saved to iCloud.
+- Your chat, token and training attempts are never saved to iCloud.
 - Nobody can connect without your token. You can replace it in `/xivchat`.
 - The connection is encrypted, and your token is never sent over it.
 - Away from home, use a VPN such as [Tailscale](https://tailscale.com).
