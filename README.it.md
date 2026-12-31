@@ -103,7 +103,7 @@ Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarl
 Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino ad allora l'invito installa la 0.9.10.
 
 - **Confronto:** metti fianco a fianco fino a quattro giocatori dello stesso combattimento, o due tue prove.
-- **Allenamento:** componi una rotation per il tuo job, o registrala dal gioco su uno striking dummy. La registrazione lascia fuori le skill di movimento. Poi seguila dal vivo e scopri quanto l'hai rispettata. XIV Chat non preme mai una skill al posto tuo.
+- **Allenamento:** componi una rotation per il tuo job, o registrala dal gioco su uno striking dummy. La registrazione lascia fuori le skill che servono solo a spostarsi. Poi seguila dal vivo e scopri quanto l'hai rispettata. XIV Chat non preme mai una skill al posto tuo.
 - **Posizioni:** a combattimento finito, il riepilogo di Battaglia mostra quelle giuste e sbagliate. Riguarda solo il tuo personaggio.
 - **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo, o aggiungi il nuovo riquadro Allenamento. iPhone, iPhone Duo e iPad hanno ognuno la propria disposizione.
 - **Personaggi:** chat, combattimenti e progressi restano divisi per personaggio.
