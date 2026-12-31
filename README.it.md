@@ -164,7 +164,7 @@ XIV Chat Bridge trova IINACT da solo. I numeri compaiono quando il tuo personagg
 **Come leggere i numeri**
 - Danni nel tempo e scudi sono stime. Le cure comprendono quelle in eccesso.
 - La Limit Break compare, segnalata, fra le skill di chi la lancia. Non conta nei danni al secondo e nelle percentuali dei danni.
-- Le azioni che ti dà l'istanza, come gli attacchi magitek, non contano nei tuoi danni. Serve il plugin 0.9.14.
+- Le azioni che ti dà l'istanza, come gli attacchi magitek, non contano nei tuoi danni. Serve il plugin 0.9.14.1.
 - **Durata dell'istanza** comprende tutto. **Tempo di battaglia** conta solo i combattimenti, e i danni al secondo si basano su questo.
 - Nelle istanze più vecchie qualche boss potrebbe non essere riconosciuto.
 - In un gruppo di più mondi, fuori dalle istanze, vedi solo il tuo personaggio.

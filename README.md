@@ -164,7 +164,7 @@ XIV Chat Bridge finds IINACT by itself. The numbers appear when your character j
 **Reading the numbers**
 - Damage over time and shields are estimates. Healing includes overhealing.
 - Limit Breaks are marked among the caster's skills. They don't count toward damage per second or damage percentages.
-- Actions a duty gives you, such as magitek attacks, don't count toward your damage. This needs plugin version 0.9.14.
+- Actions a duty gives you, such as magitek attacks, don't count toward your damage. This needs plugin version 0.9.14.1.
 - **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and damage per second is based on it.
 - In older duties, some bosses may not be recognized.
 - In a cross-world party outside a duty, you only see your own character.
