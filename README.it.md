@@ -197,6 +197,7 @@ Aggiorni da una versione prima della 0.9.2? Il token cambia: copia quello nuovo 
 - Dall'app 0.9.14 puoi accendere la sincronizzazione con iCloud. Preferenze, rotation, elenchi e parole per gli avvisi vanno allora nel tuo spazio iCloud privato.
 - Lo storico dei combattimenti comprende i nomi degli altri giocatori: va su iCloud solo se lo scegli tu.
 - La sincronizzazione con iCloud lascia fuori chat, token e prove di allenamento.
+- Per togliere i dati sincronizzati, apri **iCloud** nelle Impostazioni e tocca **Elimina i dati da iCloud**.
 - Senza il tuo token nessuno si collega. Puoi cambiarlo in `/xivchat`.
 - Il collegamento è cifrato e il token non viene mai trasmesso.
 - Fuori casa usa una VPN come [Tailscale](https://tailscale.com).

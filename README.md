@@ -197,6 +197,7 @@ Updating from a version before 0.9.2? Your token changes: copy the new one from 
 - From app version 0.9.14, you can turn on iCloud sync. Your preferences, rotations, lists and alert words then go to your private iCloud space.
 - Battle history includes other players' names, so it goes to iCloud only if you choose to add it.
 - iCloud sync leaves out your chat, token and training attempts.
+- To remove synced data, open **iCloud** in Settings and tap **Delete Data from iCloud**.
 - Nobody can connect without your token. You can replace it in `/xivchat`.
 - The connection is encrypted, and your token is never sent over it.
 - Away from home, use a VPN such as [Tailscale](https://tailscale.com).
