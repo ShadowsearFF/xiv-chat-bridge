@@ -104,7 +104,7 @@ Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino 
 
 - **Confronto:** metti fianco a fianco fino a quattro giocatori dello stesso combattimento, o due tue prove.
 - **Allenamento:** componi una rotation per il tuo job, o registrala dal gioco su uno striking dummy. La registrazione lascia fuori le skill di movimento. Poi seguila dal vivo e scopri quanto l'hai rispettata. XIV Chat non preme mai una skill al posto tuo.
-- **Posizioni:** il riepilogo di Battaglia mostra quelle prese e sbagliate, solo del tuo personaggio.
+- **Posizioni:** a combattimento finito, il riepilogo di Battaglia mostra quelle giuste e sbagliate. Riguarda solo il tuo personaggio.
 - **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo, o aggiungi il nuovo riquadro Allenamento. iPhone, iPhone Duo e iPad hanno ognuno la propria disposizione.
 - **Personaggi:** chat, combattimenti e progressi restano divisi per personaggio.
 - **iCloud:** ritrova preferenze e rotation su tutti i tuoi dispositivi. Resta spento finché non lo accendi, e scegli tu se aggiungere lo storico dei combattimenti.
@@ -142,7 +142,7 @@ Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.14.1.zip). Inst
 
 1. Collega iPhone o iPad alla stessa rete del PC.
 2. Nel gioco scrivi `/xivchat` e copia il token.
-3. Nelle impostazioni dell'app scegli il PC, inserisci il token e tocca **Connetti**.
+3. Nelle impostazioni dell'app scegli il PC, inserisci il token e collegati.
 
 ## Configura IINACT
 

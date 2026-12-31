@@ -104,7 +104,7 @@ The new plugin is already here. The new app comes with Apple's approval: until t
 
 - **Compare players:** see up to four players from one fight side by side, or two of your own attempts.
 - **Training:** build a rotation for your job, or record it from the game on a striking dummy. Recording leaves out movement skills. Then follow it live and see how closely you matched it. XIV Chat never presses a skill for you.
-- **Positionals:** the Battle summary shows the ones you hit and missed, for your character only.
+- **Positionals:** after a fight, the Battle summary shows the ones you hit and missed. It covers your character only.
 - **Dashboard:** touch and hold a tile to move, resize or remove it, or add the new Training tile. iPhone, iPhone Duo and iPad each keep their own layout.
 - **Characters:** chat, fights and progress stay separate for each character.
 - **iCloud:** share your preferences and rotations across your devices. It's off until you turn it on, and you choose whether to add your battle history.
