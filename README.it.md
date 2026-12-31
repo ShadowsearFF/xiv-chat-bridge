@@ -103,13 +103,13 @@ Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarl
 Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino ad allora l'invito installa la 0.9.10.
 
 - **Confronto:** metti fianco a fianco fino a quattro giocatori dello stesso combattimento, o due tue prove.
-- **Allenamento:** componi una rotation per il tuo job, o registrala dal gioco su uno striking dummy. Poi seguila dal vivo e scopri quanto l'hai rispettata. Allenamento richiede [IINACT](#configura-iinact). XIV Chat non preme mai una skill al posto tuo.
+- **Allenamento:** componi una rotation per il tuo job, o registrala dal gioco su uno striking dummy. La registrazione lascia fuori le skill di movimento. Poi seguila dal vivo e scopri quanto l'hai rispettata. XIV Chat non preme mai una skill al posto tuo.
 - **Posizioni:** il riepilogo di Battaglia mostra quelle prese e sbagliate, solo del tuo personaggio.
 - **Dashboard:** tieni premuto un riquadro per spostarlo, ridimensionarlo o toglierlo, o aggiungi il nuovo riquadro Allenamento. iPhone, iPhone Duo e iPad hanno ognuno la propria disposizione.
 - **Personaggi:** chat, combattimenti e progressi restano divisi per personaggio.
 - **iCloud:** ritrova preferenze e rotation su tutti i tuoi dispositivi. Resta spento finché non lo accendi, e scegli tu se aggiungere lo storico dei combattimenti.
 - **Schede:** Allenamento ha la sua e la mappa passa in Avventura. Mostra o nascondi Battaglia, Allenamento e Controller dalla prima configurazione o dalle Impostazioni.
-- **Controller:** Comandi sostituisce Hotbar e Muovi.
+- **Controller:** la scheda Comandi riunisce hotbar, levette e bersagli, al posto di Hotbar e Muovi.
 
 <p>
   <img src="images/compare.png" width="23%" alt="Due giocatori a confronto su un grafico dei danni">
@@ -146,7 +146,7 @@ Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.14.1.zip). Inst
 
 ## Configura IINACT
 
-[IINACT](https://github.com/marzent/IINACT) è un plugin separato, creato da marzent. Calcola i danni e le cure che vedi in Battaglia.
+[IINACT](https://github.com/marzent/IINACT) è un plugin separato, creato da marzent. Calcola i danni e le cure che vedi in Battaglia. Serve anche ad Allenamento.
 
 1. Nel gioco scrivi `/xlsettings` e apri **Experimental**.
 2. In **Custom Plugin Repositories** incolla questo indirizzo, premi **+** e salva:
@@ -193,10 +193,10 @@ Aggiorni da una versione prima della 0.9.2? Il token cambia: copia quello nuovo 
 
 - La chat passa direttamente dal PC al tuo dispositivo, senza server in mezzo.
 - L'app contatta il Lodestone per i ritratti e Universalis per i prezzi.
-- Senza iCloud, i tuoi dati restano sul dispositivo.
-- Dall'app 0.9.14 puoi accendere iCloud. Preferenze, rotation ed elenchi vanno allora nel tuo spazio iCloud privato.
+- L'app tiene i tuoi dati sul dispositivo. Se ne fai il backup su iCloud, il backup comprende la chat salvata.
+- Dall'app 0.9.14 puoi accendere la sincronizzazione con iCloud. Preferenze, rotation, elenchi e parole per gli avvisi vanno allora nel tuo spazio iCloud privato.
 - Lo storico dei combattimenti comprende i nomi degli altri giocatori: va su iCloud solo se lo scegli tu.
-- Chat, token e prove di allenamento non vengono mai salvati su iCloud.
+- La sincronizzazione con iCloud lascia fuori chat, token e prove di allenamento.
 - Senza il tuo token nessuno si collega. Puoi cambiarlo in `/xivchat`.
 - Il collegamento è cifrato e il token non viene mai trasmesso.
 - Fuori casa usa una VPN come [Tailscale](https://tailscale.com).
