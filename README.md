@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 ## What you can do
 
 **Home**
-- Build your Dashboard with up to four of twenty tiles, such as chat, recent tells, Party Finder or free bag space.
+- Build your Dashboard with up to four tiles. Choose from twenty, such as chat, Party Finder or free bag space.
 - Keep chat, party and friends one tap away.
 
 **Chat**
@@ -66,7 +66,7 @@ Silent audio keeps the app connected in the background. To stop it, turn off **S
 - Browse the Party Finder, join a party or link it in chat.
 - In the **Journal**, tick off daily and weekly activities, and see the time left until each reset.
 - In **Items**, search your bags, Armoury Chest, saddlebag and Retainers.
-- Follow an item there to check its market prices, and get an alert when it drops below the price you set.
+- Follow an item to check its market prices. Get an alert when it drops below your price.
 - Put your queue, Retainers and resets on the Home Screen with a widget.
 
 **People and map**
@@ -84,7 +84,7 @@ Silent audio keeps the app connected in the background. To stop it, turn off **S
 - Log out or close the game.
 
 **Appearance**
-- Pick one of ten themes inspired by the cities, from Limsa Lominsa to Solution Nine, or one of five plain colors.
+- Pick one of ten city themes, from Limsa Lominsa to Solution Nine, or five plain colors.
 - Turn animations off whenever you like.
 
 <p>
@@ -98,11 +98,11 @@ The app works in English and Italian.
 
 No PC nearby? Open **Settings** and tap **Try Without a PC** to explore with made-up players.
 
-## Coming in version 0.9.13
+## Coming in version 0.9.14
 
 The new plugin is already here. The new app comes with Apple's approval: until then, the invite installs version 0.9.10.
 
-- **Compare players:** put up to four players from the same fight side by side, or two of your own attempts.
+- **Compare players:** see up to four players from one fight side by side, or two of your own attempts.
 - **Training:** build a rotation for your job, or record it from the game on a striking dummy. Then follow it live and see how closely you matched it. Training needs [IINACT](#set-up-iinact). XIV Chat never presses a skill for you.
 - **Positionals:** the Battle summary shows the ones you hit and missed, for your character only.
 - **Dashboard:** touch and hold a tile to move, resize or remove it, or add the new Training tile. iPhone, iPhone Duo and iPad each keep their own layout.
@@ -164,7 +164,7 @@ XIV Chat Bridge finds IINACT by itself. The numbers appear when your character j
 **Reading the numbers**
 - Damage over time and shields are estimates. Healing includes overhealing.
 - Limit Breaks are marked in the caster's abilities. They don't count toward DPS or damage percentages.
-- Actions a duty gives you, such as magitek attacks, don't count toward your damage. This needs plugin version 0.9.13.
+- Actions a duty gives you, such as magitek attacks, don't count toward your damage. This needs plugin version 0.9.14.
 - **Instance Length** is the whole duty. **Time in Combat** is only the fighting, and DPS is based on it.
 - In older duties, some bosses may not be recognized.
 - In a cross-world party outside a duty, you only see your own character.
@@ -194,7 +194,7 @@ Updating from a version before 0.9.2? Your token changes: copy the new one from 
 - Chat goes straight from your PC to your device, with no server in between.
 - The app contacts the Lodestone for portraits and Universalis for item prices.
 - Without iCloud, your data stays on your device.
-- From app version 0.9.13, you can turn on iCloud. Your preferences, rotations and lists then go to your private iCloud space.
+- From app version 0.9.14, you can turn on iCloud. Your preferences, rotations and lists then go to your private iCloud space.
 - Battle history includes other players' names, so it goes to iCloud only if you choose to add it.
 - Your chat, token and training attempts are never saved to iCloud.
 - Nobody can connect without your token. You can replace it in `/xivchat`.

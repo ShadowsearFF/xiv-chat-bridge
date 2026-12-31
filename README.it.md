@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
 ## Cosa puoi fare
 
 **Home**
-- Componi la Dashboard con un massimo di quattro riquadri su venti, come chat, Tell recenti, Party Finder o spazio nelle borse.
+- Componi la Dashboard con un massimo di quattro riquadri. Ne trovi venti, come chat, Party Finder o spazio nelle borse.
 - Tieni chat, gruppo e amici a un tocco di distanza.
 
 **Chat**
@@ -66,7 +66,7 @@ Un audio muto tiene l'app collegata in background. Per fermarlo, spegni **Resta 
 - Sfoglia il Party Finder, unisciti a un gruppo o linkalo in chat.
 - Nel **Diario** spunta le attività di ogni giorno e ogni settimana, con il tempo che manca al reset.
 - In **Oggetti** cerca in borse, armeria, sella e Retainers.
-- Segui un oggetto per vederne i prezzi sul mercato e ricevere un avviso quando scende sotto la soglia che scegli.
+- Segui un oggetto per vederne i prezzi sul mercato. Ricevi un avviso quando scende sotto la tua soglia.
 - Metti coda, Retainers e reset nella schermata Home con un widget.
 
 **Persone e mappa**
@@ -84,7 +84,7 @@ Un audio muto tiene l'app collegata in background. Per fermarlo, spegni **Resta 
 - Fai Logout o chiudi il gioco.
 
 **Aspetto**
-- Scegli fra dieci temi ispirati alle città, da Limsa Lominsa a Solution Nine, o cinque a tinta unita.
+- Scegli fra dieci temi delle città, da Limsa Lominsa a Solution Nine, o cinque a tinta unita.
 - Spegni le animazioni quando vuoi.
 
 <p>
@@ -98,7 +98,7 @@ L'app è in italiano e inglese.
 
 Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarla con giocatori inventati.
 
-## In arrivo con la versione 0.9.13
+## In arrivo con la versione 0.9.14
 
 Il plugin nuovo c'è già. L'app nuova arriva con l'approvazione di Apple: fino ad allora l'invito installa la 0.9.10.
 
@@ -164,7 +164,7 @@ XIV Chat Bridge trova IINACT da solo. I numeri compaiono quando il tuo personagg
 **Come leggere i numeri**
 - Danni nel tempo e scudi sono stime. Le cure comprendono quelle in eccesso.
 - La Limit Break compare, segnalata, fra le abilità di chi la lancia. Non conta nel DPS e nelle percentuali dei danni.
-- Le azioni che ti dà l'istanza, come gli attacchi magitek, non contano nei tuoi danni. Serve il plugin 0.9.13.
+- Le azioni che ti dà l'istanza, come gli attacchi magitek, non contano nei tuoi danni. Serve il plugin 0.9.14.
 - **Durata dell'istanza** comprende tutto. **Tempo di battaglia** conta solo i combattimenti, e il DPS si basa su questo.
 - Nelle istanze più vecchie qualche boss potrebbe non essere riconosciuto.
 - In un gruppo di più mondi, fuori dalle istanze, vedi solo il tuo personaggio.
@@ -194,7 +194,7 @@ Aggiorni da una versione prima della 0.9.2? Il token cambia: copia quello nuovo 
 - La chat passa direttamente dal PC al tuo dispositivo, senza server in mezzo.
 - L'app contatta il Lodestone per i ritratti e Universalis per i prezzi.
 - Senza iCloud, i tuoi dati restano sul dispositivo.
-- Dall'app 0.9.13 puoi accendere iCloud. Preferenze, rotation ed elenchi vanno allora nel tuo spazio iCloud privato.
+- Dall'app 0.9.14 puoi accendere iCloud. Preferenze, rotation ed elenchi vanno allora nel tuo spazio iCloud privato.
 - Lo storico dei combattimenti comprende i nomi degli altri giocatori: va su iCloud solo se lo scegli tu.
 - Chat, token e prove di allenamento non vengono mai salvati su iCloud.
 - Senza il tuo token nessuno si collega. Puoi cambiarlo in `/xivchat`.
