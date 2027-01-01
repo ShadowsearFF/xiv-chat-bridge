@@ -3,10 +3,10 @@
     "Author":  "ShadowsearFF",
     "Name":  "XIV Chat Bridge",
     "InternalName":  "XIVChatBridge",
-    "AssemblyVersion":  "0.9.15.0",
+    "AssemblyVersion":  "0.9.16.0",
     "Punchline":  "Game chat, controls and fight stats on your iPhone or iPad.",
     "Description":  "Connects the game to the XIV Chat app over your home network or VPN: chat, hotbars, maps, Duty Finder, Teleport and more.\nFight stats and rotation training also need the IINACT plugin.\nType /xivchat to see the address and token.",
-    "Changelog":  "- Answer game prompts from the app: invites, confirmations, ready checks, duty pops and choice lists.\n- Teleport and Return from the app, with costs, favorites, estates, aetheryte tickets and the Return cooldown.\n- The plugin presses a button or teleports only after you tap in the app.\n- You can turn off answers to game prompts in /xivchat.\n- Removed the camera speed setting, which had no effect.",
+    "Changelog":  "- Late commands, or commands that no longer match what is in the game, are ignored. Needs app 0.9.16.\n- A chat message sent again after a lost connection appears only once. Needs app 0.9.16.\n- Party Finder: you join only the listing you picked.\n- Inviting a player now needs phone control turned on in /xivchat.\n- Fight stats: players with the same name stay apart, and very short fights no longer replace the previous one.\n- Logging out clears the Duty Finder queue and the previous character\u0027s Retainers.",
     "ApplicableVersion":  "any",
     "RepoUrl":  "https://github.com/ShadowsearFF/xiv-chat-bridge",
     "Tags":  [
@@ -20,8 +20,8 @@
     "LoadPriority":  0,
     "IconUrl":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/images/icon.png",
     "AcceptsFeedback":  false,
-    "LastUpdate":  1798735036,
-    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/plugin/XIVChatBridge-0.9.15.zip",
-    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/plugin/XIVChatBridge-0.9.15.zip"
+    "LastUpdate":  1798800808,
+    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/plugin/XIVChatBridge-0.9.16.zip",
+    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/plugin/XIVChatBridge-0.9.16.zip"
 }
 ]
