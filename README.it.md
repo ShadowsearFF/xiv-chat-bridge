@@ -12,9 +12,6 @@
 
 XIV Satchel è gratuita, senza account, pubblicità o statistiche d'uso. Servono un PC Windows e un plugin di Dalamud, che collega il gioco all'app.
 
-> [!NOTE]
-> Finché TestFlight non propone la 0.9.17, l'app sul tuo dispositivo mostra ancora il nome e il comando precedenti. Nel gioco scrivi sempre `/xivsatchel`.
-
 > [!WARNING]
 > Dalamud e i plugin di terze parti violano i termini di servizio di Square Enix. Li usi a tuo rischio.
 
@@ -34,8 +31,6 @@ XIV Satchel è gratuita, senza account, pubblicità o statistiche d'uso. Servono
 Per le novità, segui [@XIVSatchel](https://x.com/XIVSatchel) su X.
 
 ## Cosa puoi fare
-
-Questa pagina descrive la versione 0.9.17. Finché TestFlight non la propone, l'invito installa una versione precedente dell'app, dove possono mancare alcune [Novità](#novità-della-0917).
 
 **Home**
 - Componi la Dashboard con un massimo di quattro riquadri. Ne trovi ventidue, come chat, Teleport o spazio nelle borse.
@@ -183,8 +178,6 @@ Preferisci il file? [Scarica il plugin](plugin/XIVSatchelBridge-0.9.17.zip). Ins
 1. Installa [TestFlight](https://apps.apple.com/it/app/testflight/id899247664), l'app di Apple per le versioni di prova.
 2. Apri l'[invito a XIV Satchel](https://testflight.apple.com/join/6PNJYecK) dall'iPhone o dall'iPad.
 
-Questa pagina descrive la versione 0.9.17. Finché TestFlight non la propone, l'invito installa una versione precedente dell'app, dove possono mancare alcune [Novità](#novità-della-0917).
-
 Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarla con giocatori inventati.
 
 ### 3. Collega l'app
@@ -266,7 +259,7 @@ Dalla versione 0.9.14:
 
 ### Come aggiornare
 
-1. Aggiorna l'app da TestFlight quando compare la 0.9.17.
+1. Aggiorna l'app da TestFlight.
 2. Nel gioco scrivi `/xlplugins` e aggiorna il plugin.
 
 Token e impostazioni restano come sono. Se la sincronizzazione con iCloud è accesa, ora [comprende](#privacy-e-sicurezza) anche gli indirizzi dei PC salvati.
