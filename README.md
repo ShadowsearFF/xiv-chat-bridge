@@ -1,10 +1,19 @@
 <img src="images/icon.png" width="96" alt="">
 
-# XIV Chat
+# XIV Satchel
 
 [Italiano](README.it.md)
 
-XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your party, fights, duties, map and hotbars. A Dalamud plugin on your PC connects the game to the app.
+**Your Final Fantasy XIV chat on iPhone and iPad, while the game runs on your PC.** Your party, duties, map, hotbars and fights come along too.
+
+- Step away from your PC and still get Tells, duty pops and party invites.
+- Keep chat, map and hotbars at hand on a second screen while you play.
+- Look back at your fights and practice your rotation.
+
+XIV Satchel is free, with no account, ads or analytics. You need a Windows PC and a Dalamud plugin, which connects the game to the app.
+
+> [!NOTE]
+> XIV Satchel used to be called XIV Chat. Until version 0.9.17, the app and the plugin still show the old name.
 
 > [!WARNING]
 > Dalamud and third-party plugins break Square Enix's Terms of Service. Use them at your own risk.
@@ -12,6 +21,7 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
 <p>
   <img src="images/wide.png" width="100%" alt="Chat with the party and the map next to it, on an open iPhone Duo">
 </p>
+
 <p>
   <img src="images/dashboard.png" width="23%" alt="Dashboard with Teleport, battle, party and queue">
   <img src="images/battle.png" width="23%" alt="Damage per second for you and your party">
@@ -19,32 +29,13 @@ XIV Chat brings your Final Fantasy XIV chat to iPhone and iPad, along with your 
   <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks, walk and run slider and Macro 99">
 </p>
 
-**[Get started](#get-started)** · [What's new](#whats-new-in-0915) · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
+**[Get started](#get-started)** · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [What's new](#whats-new-in-0916) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
 
-## What's new in 0.9.15
-
-The plugin is already out. In the app, these features arrive with version 0.9.16. Until then, TestFlight installs an earlier version.
-
-- **Game requests:** answer invites, ready checks, duty pops and Yes/No questions without going back to your PC.
-- **Teleport:** see your destinations and their cost in Adventure, or add a tile to your Dashboard. Return is there too.
-- **New messages:** each channel shows how many you haven't read, and you can mark them as read.
-- **Saved PCs:** keep several PCs, with one address for home and one for away, and switch with a tap.
-- **Controller:** walk or run without holding the stick, and use your Macro 99 from its own button.
-
-<p>
-  <img src="images/game-request.png" width="23%" alt="A party invite from the game, answered in the app">
-  <img src="images/teleport.png" width="23%" alt="Teleport destinations with their cost">
-  <img src="images/new-messages.png" width="23%" alt="Channels showing how many messages are new">
-  <img src="images/saved-pcs.png" width="23%" alt="A saved PC with one address for home and one for away">
-</p>
-
-**How to update**
-1. Update the app in TestFlight when version 0.9.16 appears there.
-2. In game, type `/xlplugins` and update **XIV Chat Bridge**.
-
-Your token and settings stay as they are. If iCloud sync is on, your saved PC addresses now [sync too](#privacy-and-safety).
+Follow [@XIVSatchel](https://x.com/XIVSatchel) on X for news.
 
 ## What you can do
+
+This page describes app version 0.9.16. Until TestFlight offers it, the invite installs 0.9.14, without the features listed in [What's new](#whats-new-in-0916).
 
 **Home**
 - Build your Dashboard with up to four tiles. Choose from twenty-two, such as chat, Teleport or free bag space.
@@ -61,35 +52,21 @@ Your token and settings stay as they are. If iCloud sync is on, your saved PC ad
 - Spot channels with new messages at a glance, and pick up where you left off.
 - Touch and hold a channel to mark it as read or hide its count.
 - Follow Tells as separate conversations, one per person.
+- If a message doesn't reach the game, it goes back to the text field.
 - Search your messages, and answer faster with Quick Replies.
 - Translate messages, or your own reply, right on your device.
 - Tap a name to send a Tell, invite or mute a player.
 
-**Battle** (needs [IINACT](#4-set-up-iinact-optional))
-- See your party's damage, healing and damage taken during the fight.
-- Open a player to see skills, targets, effects and deaths.
-- Compare up to four players from one fight, or two of your own attempts.
-- See which positionals you hit and missed. This covers your character only.
-- Go back to past fights by duty, add notes and follow your progress.
-- Review each pull on its own, or open **Whole Instance** in **History** to add them up.
-- Choose **Bosses Only** to leave out trash mobs.
-- Export a fight as an image or a spreadsheet, with other players' names hidden if you like.
+**Game requests**
+- Answer invites, ready checks, duty pops, Yes/No questions and lists from the app.
+- Requests appear in a card while the app is open. Shrink it, or turn it off in **Settings**.
+- If an answer could cost you something, the app asks you to confirm.
+- Trades, prices, quantities and typed answers stay on your PC.
 
-**Training** (needs [IINACT](#4-set-up-iinact-optional))
-- Build a rotation for your job, with an opener and a cycle.
-- Or record it from the game: use your skills on a striking dummy.
-- Follow it live: the app shows the next skill and marks the ones you swap or skip.
-- See how closely you matched it, with tips for the next attempt.
-- Share a rotation as a file, or import one.
-
-XIV Chat never presses a skill for you.
-
-<p>
-  <img src="images/positionals.png" width="23%" alt="Battle summary with positionals hit and missed">
-  <img src="images/compare.png" width="23%" alt="Damage of two players over time, side by side">
-  <img src="images/record-rotation.png" width="23%" alt="Recording a rotation skill by skill">
-  <img src="images/training-result.png" width="23%" alt="Rotation accuracy after an attempt">
-</p>
+**Party and friends**
+- Watch your party's HP and MP, and tap a member to target them.
+- See which friends and Free Company members are online.
+- Keep the map and your party next to the chat on iPad and an open iPhone Duo.
 
 **Adventure**
 - Queue for a roulette or up to five duties, with options such as Unrestricted Party.
@@ -101,16 +78,12 @@ XIV Chat never presses a skill for you.
 - In **Teleport**, pick a destination and see what it costs. Your in-game favorites, homes and Aetheryte Tickets are there too.
 - Use Return, or check how long until it's ready.
 
-**Party and friends**
-- Watch your party's HP and MP, and tap a member to target them.
-- See which friends and Free Company members are online.
-- Keep the map and your party next to the chat on iPad and an open iPhone Duo.
-
-**Game requests**
-- Answer invites, ready checks, duty pops, Yes/No questions and lists from the app.
-- Requests appear in a card while the app is open. Shrink it, or turn it off in **Settings**.
-- If an answer could cost you something, the app asks you to confirm.
-- Trades, prices, quantities and typed answers stay on your PC.
+<p>
+  <img src="images/new-messages.png" width="23%" alt="Channels showing how many messages are new">
+  <img src="images/game-request.png" width="23%" alt="A party invite from the game, answered in the app">
+  <img src="images/party-finder.png" width="23%" alt="Party Finder listings with open roles">
+  <img src="images/teleport.png" width="23%" alt="Teleport destinations with their cost">
+</p>
 
 **Controller**
 - Use hotbars, cross hotbars, the Quick Panel, macros and emotes.
@@ -124,6 +97,43 @@ XIV Chat never presses a skill for you.
 <p>
   <img src="images/duo-teleport.png" width="62%" alt="Teleport on an open iPhone Duo">
   <img src="images/ipad-controller.png" width="31%" alt="Controller on iPad">
+</p>
+
+**Battle** (needs [IINACT](#4-set-up-iinact-optional))
+- See your party's damage, healing and damage taken during the fight.
+- Open a player to see skills, targets, effects and deaths.
+- Compare up to four players from one fight, or two of your own attempts.
+- See which positionals you hit and missed. This covers your character only.
+- Go back to past fights by duty, add notes and follow your progress.
+- Share your battle history with iCloud to read past the latest 500 fights in **Older Fights**.
+- Clear out old fights by age or date with **Clean Up History**.
+- Review each pull on its own, or open **Whole Instance** in **History** to add them up.
+- Choose **Bosses Only** to leave out trash mobs.
+- Export a fight as an image or a spreadsheet, with other players' names hidden if you like.
+
+<p>
+  <img src="images/positionals.png" width="23%" alt="Battle summary with positionals hit and missed">
+  <img src="images/compare.png" width="23%" alt="Damage of two players over time, side by side">
+  <img src="images/skill-order.png" width="23%" alt="Skills of two players, lined up by moment">
+</p>
+
+<p>
+  <img src="images/older-fights.png" width="23%" alt="Older fights, grouped by duty">
+  <img src="images/clean-up-history.png" width="23%" alt="Choosing which fights to delete, by age or date">
+</p>
+
+**Training** (needs [IINACT](#4-set-up-iinact-optional))
+- Build a rotation for your job, with an opener and a cycle.
+- Or record it from the game: use your skills on a striking dummy.
+- Follow it live: the app shows the next skill and marks the ones you swap or skip.
+- See how closely you matched it, with tips for the next attempt.
+- Share a rotation as a file, or import one.
+
+XIV Satchel never presses a skill for you.
+
+<p>
+  <img src="images/record-rotation.png" width="23%" alt="Recording a rotation skill by skill">
+  <img src="images/training-result.png" width="23%" alt="Rotation accuracy after an attempt">
 </p>
 
 **Alerts and widgets**
@@ -141,9 +151,9 @@ XIV Chat never presses a skill for you.
 - Use the app in English or Italian.
 
 <p>
-  <img src="images/party-finder.png" width="23%" alt="Party Finder listings with open roles">
   <img src="images/theme-limsa-lominsa.png" width="23%" alt="Limsa Lominsa theme">
   <img src="images/theme-gridania.png" width="23%" alt="Gridania theme">
+  <img src="images/theme-kugane.png" width="23%" alt="Kugane theme">
   <img src="images/dashboard-edit.png" width="23%" alt="Crystarium theme, while editing the Dashboard">
 </p>
 
@@ -152,7 +162,7 @@ XIV Chat never presses a skill for you.
 **What you need**
 - A Windows PC running the game through XIVLauncher, with Dalamud on.
 - An iPhone with iOS 27 or an iPad with iPadOS 27, or later.
-- Version 0.9.15 or later of both the app and the plugin.
+- The latest versions of the app and the plugin.
 
 ### 1. Install the plugin
 
@@ -160,20 +170,20 @@ XIV Chat never presses a skill for you.
 2. Under **Custom Plugin Repositories**, paste this address, press **+** and save:
 
    ```
-   https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/repo.json
+   https://raw.githubusercontent.com/ShadowsearFF/xiv-satchel-bridge/main/repo.json
    ```
 
 3. Type `/xlplugins`, open **All Plugins**, search for **XIV Chat Bridge** and install it.
 4. If Windows asks about network access, allow private networks only.
 
-Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.15.zip). Installed by hand, it won't update itself.
+Prefer a file? [Download the plugin](plugin/XIVChatBridge-0.9.16.zip). Installed by hand, it won't update itself.
 
 ### 2. Install the app
 
 1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions.
-2. Open the [XIV Chat invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
+2. Open the [XIV Satchel invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
 
-For now, TestFlight installs an earlier version. The features in [What's new](#whats-new-in-0915) arrive with app version 0.9.16.
+This page describes app version 0.9.16. Until TestFlight offers it, the invite installs 0.9.14, without the features listed in [What's new](#whats-new-in-0916).
 
 No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up players.
 
@@ -192,6 +202,10 @@ Already past the first screens? Open **Settings** and tap **Connect Your PC**.
 - To use the same PC at home and away, tap **Edit**, then **Add an Address**. The token stays the same.
 - Tap an address to switch to it. If it doesn't answer, the app tries that PC's other addresses.
 
+<p>
+  <img src="images/saved-pcs.png" width="23%" alt="A saved PC with one address for home and one for away">
+</p>
+
 ### 4. Set up IINACT (optional)
 
 [IINACT](https://github.com/marzent/IINACT) is a separate plugin by marzent that reads what happens in your fights. Battle and Training need it. Everything else works without it.
@@ -207,11 +221,11 @@ Already past the first screens? Open **Settings** and tap **Connect Your PC**.
 4. Type `/iinact`. The **Status** tab should say **Listening on**.
 5. In the app, open **Battle**. If it's off, tap **Turn On**.
 
-XIV Chat Bridge finds IINACT by itself. The numbers appear when your character joins a fight.
+The plugin finds IINACT by itself. The numbers appear when your character joins a fight.
 
 **IINACT's log on your PC**
 
-IINACT saves a log in `Documents\IINACT`, and it includes your chat. XIV Chat doesn't need it. To change this, type `/iinact` and open **Parser**:
+IINACT saves a log in `Documents\IINACT`, and it includes your chat. XIV Satchel doesn't need it. To change this, type `/iinact` and open **Parser**:
 - To stop the log, turn off **Write out network log file**.
 - To leave out only the chat, turn off **Include chat and echo messages in log files**.
 
@@ -237,7 +251,27 @@ Recording leaves out auto-attacks and skills that only move you.
 
 ## Updates
 
-TestFlight updates the app. Dalamud finds new plugin versions on its own. To install them automatically:
+### What's new in 0.9.16
+
+Since version 0.9.14:
+
+- **Game requests:** answer invites, ready checks, duty pops and Yes/No questions without going back to your PC.
+- **Teleport:** see your destinations and their cost in Adventure, or add a tile to your Dashboard. Return is there too.
+- **New messages:** each channel shows how many you haven't read, and you can mark them as read.
+- **Safer sending:** the app checks that each message reached the game.
+- **Saved PCs:** keep several PCs, with one address for home and one for away, and switch with a tap.
+- **Controller:** walk or run without holding the stick, use your Macro 99 from its own button and see your target's HP.
+- **Battle history:** read fights past the latest 500 from iCloud, and delete old ones by age or date.
+- **Invites:** to invite a player from the app, **Phone control** now has to be on in `/xivchat`.
+
+### How to update
+
+1. Update the app in TestFlight when version 0.9.16 appears there.
+2. In game, type `/xlplugins` and update **XIV Chat Bridge**.
+
+Your token and settings stay as they are. If iCloud sync is on, your saved PC addresses now [sync too](#privacy-and-safety).
+
+Dalamud finds new plugin versions on its own. To install them automatically:
 
 1. Type `/xlsettings` and open **Auto-Updates**.
 2. Under **Per-plugin overrides**, add XIV Chat Bridge and pick **Always update this**.
@@ -249,7 +283,7 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 - The connection is encrypted, and your token is never sent over it.
 - Nobody can connect without your token. Keep it to yourself: it lets people write as you. You can replace it in `/xivchat`.
 - Never open the plugin's port on your router. Away from home, use a VPN such as [Tailscale](https://tailscale.com).
-- Phone control starts switched on. You can turn it off in `/xivchat`.
+- **Phone control** starts switched on. It lets the app use your hotbars, teleport and invite players. You can turn it off in `/xivchat`.
 
 **Your data**
 - The app keeps your data on your device. If you back up your device to iCloud, the backup includes your saved chat.
@@ -260,8 +294,11 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 - It's off until you turn it on. Your preferences, rotations, lists and alert words then go to your private iCloud space.
 - Your saved PCs sync too, with their names, addresses and ports. Tokens don't: enter each one once on every device.
 - Battle history includes other players' names, so it syncs only if you choose to add it.
+- Each device keeps the latest 500 fights per character. If your history syncs, older ones are only in iCloud: deleting them there is permanent.
 - Your chat and training attempts never sync.
 - To remove synced data, open **iCloud** in Settings and tap **Delete Data from iCloud**.
+
+Questions about your data? Write to [xivsatchel@proton.me](mailto:xivsatchel@proton.me).
 
 ## Problems?
 
@@ -279,11 +316,11 @@ TestFlight updates the app. Dalamud finds new plugin versions on its own. To ins
 
 **Game requests don't appear.** In **Settings**, check that **Show in the App** is on under **Game Requests**. In `/xivchat`, turn on **Phone control** and **Answers to game prompts**.
 
-**Teleport is off.** Type `/xivchat` and turn on **Phone control**.
+**Teleport is off, or you can't invite a player.** Type `/xivchat` and turn on **Phone control**.
 
 **Retainer times are missing.** Open a summoning bell once in game.
 
-Still stuck? [Open an issue](https://github.com/ShadowsearFF/xiv-chat-bridge/issues) and say what happened. Never post your token.
+Still stuck? [Open an issue](https://github.com/ShadowsearFF/xiv-satchel-bridge/issues) or write to [xivsatchel@proton.me](mailto:xivsatchel@proton.me). Never share your token.
 
 ## Credits
 
@@ -294,6 +331,6 @@ Still stuck? [Open an issue](https://github.com/ShadowsearFF/xiv-chat-bridge/iss
 - The app's titles use the [Saira](https://github.com/Omnibus-Type/Saira) typeface by Omnibus-Type.
 - The plugin includes [other open source libraries](THIRD-PARTY-NOTICES.txt).
 
-These projects are independent and not affiliated with XIV Chat.
+These projects are independent and not affiliated with XIV Satchel.
 
 <sub>Unofficial project, not affiliated with Square Enix. FINAL FANTASY is a trademark of Square Enix Holdings Co., Ltd.</sub>
