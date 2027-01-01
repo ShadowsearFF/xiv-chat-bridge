@@ -176,7 +176,7 @@ XIV Satchel non preme mai una skill al posto tuo.
 3. Scrivi `/xlplugins`, apri **Tutti i Plugin**, cerca **XIV Chat Bridge** e installalo.
 4. Se Windows chiede l'accesso alla rete, consenti solo le reti private.
 
-Preferisci il file? [Scarica il plugin](plugin/XIVChatBridge-0.9.16.zip). Installato a mano, non si aggiorna da solo.
+Preferisci il file? [Scarica il plugin](plugin/XIVSatchelBridge-0.9.17.zip). Installato a mano, non si aggiorna da solo.
 
 ### 2. Installa l'app
 
