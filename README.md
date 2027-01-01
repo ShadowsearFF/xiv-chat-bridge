@@ -13,7 +13,7 @@
 XIV Satchel is free, with no account, ads or analytics. You need a Windows PC and a Dalamud plugin, which connects the game to the app.
 
 > [!NOTE]
-> XIV Satchel used to be called XIV Chat. Until version 0.9.17, iOS still shows that name, the plugin is listed as **XIV Chat Bridge** and `/xivchat` opens its window.
+> Until TestFlight offers version 0.9.17, the app on your device still shows its earlier name and an older command. In game, always type `/xivsatchel`.
 
 > [!WARNING]
 > Dalamud and third-party plugins break Square Enix's Terms of Service. Use them at your own risk.
@@ -29,13 +29,13 @@ XIV Satchel is free, with no account, ads or analytics. You need a Windows PC an
   <img src="images/controls.png" width="23%" alt="Controller with cross hotbar, sticks, walk and run slider and Macro 99">
 </p>
 
-**[Get started](#get-started)** · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [What's new](#whats-new-in-0916) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
+**[Get started](#get-started)** · [Features](#what-you-can-do) · [IINACT](#4-set-up-iinact-optional) · [What's new](#whats-new-in-0917) · [Privacy](#privacy-and-safety) · [Problems](#problems) · [Credits](#credits)
 
 Follow [@XIVSatchel](https://x.com/XIVSatchel) on X for news.
 
 ## What you can do
 
-This page describes app version 0.9.16. Until TestFlight offers it, the invite installs 0.9.14, without the features listed in [What's new](#whats-new-in-0916).
+This page describes version 0.9.17. Until TestFlight offers it, the invite installs an earlier app version, which may lack some features in [What's new](#whats-new-in-0917).
 
 **Home**
 - Build your Dashboard with up to four tiles. Choose from twenty-two, such as chat, Teleport or free bag space.
@@ -173,7 +173,7 @@ XIV Satchel never presses a skill for you.
    https://raw.githubusercontent.com/ShadowsearFF/xiv-satchel-bridge/main/repo.json
    ```
 
-3. Type `/xlplugins`, open **All Plugins**, search for **XIV Chat Bridge** and install it.
+3. Type `/xlplugins`, open **All Plugins**, search for **XIV Satchel Bridge** and install it.
 4. If Windows asks about network access, allow private networks only.
 
 Prefer a file? [Download the plugin](plugin/XIVSatchelBridge-0.9.17.zip). Installed by hand, it won't update itself.
@@ -183,14 +183,14 @@ Prefer a file? [Download the plugin](plugin/XIVSatchelBridge-0.9.17.zip). Instal
 1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664), Apple's app for test versions.
 2. Open the [XIV Satchel invite](https://testflight.apple.com/join/6PNJYecK) on your iPhone or iPad.
 
-This page describes app version 0.9.16. Until TestFlight offers it, the invite installs 0.9.14, without the features listed in [What's new](#whats-new-in-0916).
+This page describes version 0.9.17. Until TestFlight offers it, the invite installs an earlier app version, which may lack some features in [What's new](#whats-new-in-0917).
 
 No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up players.
 
 ### 3. Connect the app
 
 1. Start the game and connect your iPhone or iPad to the same network as your PC.
-2. In game, type `/xivchat` to open the plugin's window, then copy the token.
+2. In game, type `/xivsatchel` to open the plugin's window, then copy the token.
 3. Open the app, choose your tabs and follow the steps to **Set Up Connection**.
 4. If iOS asks, allow access to the local network.
 5. Pick your PC, enter the token and tap **Connect**.
@@ -251,7 +251,7 @@ Recording leaves out auto-attacks and skills that only move you.
 
 ## Updates
 
-### What's new in 0.9.16
+### What's new in 0.9.17
 
 Since version 0.9.14:
 
@@ -266,7 +266,7 @@ Since version 0.9.14:
 
 ### How to update
 
-1. Update the app in TestFlight when version 0.9.16 appears there.
+1. Update the app in TestFlight when version 0.9.17 appears there.
 2. In game, type `/xlplugins` and update the plugin.
 
 Your token and settings stay as they are. If iCloud sync is on, your saved PC addresses now [sync too](#privacy-and-safety).

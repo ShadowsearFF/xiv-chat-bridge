@@ -13,7 +13,7 @@
 XIV Satchel è gratuita, senza account, pubblicità o statistiche d'uso. Servono un PC Windows e un plugin di Dalamud, che collega il gioco all'app.
 
 > [!NOTE]
-> XIV Satchel si chiamava XIV Chat. Fino alla versione 0.9.17 iOS mostra ancora quel nome, il plugin in elenco è **XIV Chat Bridge** e `/xivchat` ne apre la finestra.
+> Finché TestFlight non propone la 0.9.17, l'app sul tuo dispositivo mostra ancora il nome e il comando precedenti. Nel gioco scrivi sempre `/xivsatchel`.
 
 > [!WARNING]
 > Dalamud e i plugin di terze parti violano i termini di servizio di Square Enix. Li usi a tuo rischio.
@@ -29,13 +29,13 @@ XIV Satchel è gratuita, senza account, pubblicità o statistiche d'uso. Servono
   <img src="images/controls.png" width="23%" alt="Controller con cross hotbar, levette, cursore per camminare o correre e Macro 99">
 </p>
 
-**[Per iniziare](#per-iniziare)** · [Funzioni](#cosa-puoi-fare) · [IINACT](#4-configura-iinact-facoltativo) · [Novità](#novità-della-0916) · [Privacy](#privacy-e-sicurezza) · [Problemi](#problemi) · [Crediti](#crediti)
+**[Per iniziare](#per-iniziare)** · [Funzioni](#cosa-puoi-fare) · [IINACT](#4-configura-iinact-facoltativo) · [Novità](#novità-della-0917) · [Privacy](#privacy-e-sicurezza) · [Problemi](#problemi) · [Crediti](#crediti)
 
 Per le novità, segui [@XIVSatchel](https://x.com/XIVSatchel) su X.
 
 ## Cosa puoi fare
 
-Questa pagina descrive la versione 0.9.16 dell'app. Finché TestFlight non la propone, l'invito installa la 0.9.14, senza le funzioni elencate nelle [Novità](#novità-della-0916).
+Questa pagina descrive la versione 0.9.17. Finché TestFlight non la propone, l'invito installa una versione precedente dell'app, dove possono mancare alcune [Novità](#novità-della-0917).
 
 **Home**
 - Componi la Dashboard con un massimo di quattro riquadri. Ne trovi ventidue, come chat, Teleport o spazio nelle borse.
@@ -173,7 +173,7 @@ XIV Satchel non preme mai una skill al posto tuo.
    https://raw.githubusercontent.com/ShadowsearFF/xiv-satchel-bridge/main/repo.json
    ```
 
-3. Scrivi `/xlplugins`, apri **Tutti i Plugin**, cerca **XIV Chat Bridge** e installalo.
+3. Scrivi `/xlplugins`, apri **Tutti i Plugin**, cerca **XIV Satchel Bridge** e installalo.
 4. Se Windows chiede l'accesso alla rete, consenti solo le reti private.
 
 Preferisci il file? [Scarica il plugin](plugin/XIVSatchelBridge-0.9.17.zip). Installato a mano, non si aggiorna da solo.
@@ -183,14 +183,14 @@ Preferisci il file? [Scarica il plugin](plugin/XIVSatchelBridge-0.9.17.zip). Ins
 1. Installa [TestFlight](https://apps.apple.com/it/app/testflight/id899247664), l'app di Apple per le versioni di prova.
 2. Apri l'[invito a XIV Satchel](https://testflight.apple.com/join/6PNJYecK) dall'iPhone o dall'iPad.
 
-Questa pagina descrive la versione 0.9.16 dell'app. Finché TestFlight non la propone, l'invito installa la 0.9.14, senza le funzioni elencate nelle [Novità](#novità-della-0916).
+Questa pagina descrive la versione 0.9.17. Finché TestFlight non la propone, l'invito installa una versione precedente dell'app, dove possono mancare alcune [Novità](#novità-della-0917).
 
 Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarla con giocatori inventati.
 
 ### 3. Collega l'app
 
 1. Avvia il gioco e collega iPhone o iPad alla stessa rete del PC.
-2. Nel gioco scrivi `/xivchat` per aprire la finestra del plugin e copia il token.
+2. Nel gioco scrivi `/xivsatchel` per aprire la finestra del plugin e copia il token.
 3. Apri l'app, scegli le schede e segui i passi fino a **Configura il collegamento**.
 4. Se iOS lo chiede, consenti l'accesso alla rete locale.
 5. Scegli il PC, inserisci il token e tocca **Collega**.
@@ -251,7 +251,7 @@ La registrazione lascia fuori gli attacchi automatici e le skill che servono sol
 
 ## Aggiornamenti
 
-### Novità della 0.9.16
+### Novità della 0.9.17
 
 Dalla versione 0.9.14:
 
@@ -266,7 +266,7 @@ Dalla versione 0.9.14:
 
 ### Come aggiornare
 
-1. Aggiorna l'app da TestFlight quando compare la 0.9.16.
+1. Aggiorna l'app da TestFlight quando compare la 0.9.17.
 2. Nel gioco scrivi `/xlplugins` e aggiorna il plugin.
 
 Token e impostazioni restano come sono. Se la sincronizzazione con iCloud è accesa, ora [comprende](#privacy-e-sicurezza) anche gli indirizzi dei PC salvati.
