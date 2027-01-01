@@ -1,14 +1,14 @@
 [
 {
     "Author":  "ShadowsearFF",
-    "Name":  "XIV Chat Bridge",
+    "Name":  "XIV Satchel Bridge",
     "InternalName":  "XIVChatBridge",
-    "AssemblyVersion":  "0.9.16.0",
+    "AssemblyVersion":  "0.9.17.0",
     "Punchline":  "Game chat, controls and fight stats on your iPhone or iPad.",
-    "Description":  "Connects the game to the XIV Chat app over your home network or VPN: chat, hotbars, maps, Duty Finder, Teleport and more.\nFight stats and rotation training also need the IINACT plugin.\nType /xivchat to see the address and token.",
-    "Changelog":  "- Late commands, or commands that no longer match what is in the game, are ignored. Needs app 0.9.16.\n- A chat message sent again after a lost connection appears only once. Needs app 0.9.16.\n- Party Finder: you join only the listing you picked.\n- Inviting a player now needs phone control turned on in /xivchat.\n- Fight stats: players with the same name stay apart, and very short fights no longer replace the previous one.\n- Logging out clears the Duty Finder queue and the previous character\u0027s Retainers.",
+    "Description":  "Connects the game to the XIV Satchel app over your home network or VPN: chat, hotbars, maps, Duty Finder, Teleport and more.\nFight stats and rotation training also need the IINACT plugin.\nType /xivsatchel to see the address and token.",
+    "Changelog":  "- New name: XIV Chat Bridge is now XIV Satchel Bridge, and the app is XIV Satchel. Your token and settings stay the same.\n- Open the settings with /xivsatchel. /xivchat still works, unless another plugin already uses it.\n- If another program already uses the port, the settings window now tells you.",
     "ApplicableVersion":  "any",
-    "RepoUrl":  "https://github.com/ShadowsearFF/xiv-chat-bridge",
+    "RepoUrl":  "https://github.com/ShadowsearFF/xiv-satchel-bridge",
     "Tags":  [
                  "chat",
                  "mobile"
@@ -18,10 +18,10 @@
     "LoadSync":  false,
     "CanUnloadAsync":  false,
     "LoadPriority":  0,
-    "IconUrl":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/images/icon.png",
+    "IconUrl":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-satchel-bridge/main/images/icon.png",
     "AcceptsFeedback":  false,
-    "LastUpdate":  1798800602,
-    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.16.zip",
-    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-chat-bridge/main/test/XIVChatBridge-0.9.16.zip"
+    "LastUpdate":  1798805179,
+    "DownloadLinkInstall":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-satchel-bridge/main/test/XIVChatBridge-0.9.17.zip",
+    "DownloadLinkUpdate":  "https://raw.githubusercontent.com/ShadowsearFF/xiv-satchel-bridge/main/test/XIVChatBridge-0.9.17.zip"
 }
 ]
