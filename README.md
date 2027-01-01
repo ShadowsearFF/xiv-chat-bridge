@@ -4,7 +4,7 @@
 
 [Italiano](README.it.md)
 
-**Your Final Fantasy XIV chat on iPhone and iPad, while the game runs on your PC.** Your party, duties, map, hotbars and fights come along too.
+**Your Final Fantasy XIV kit on iPhone and iPad, while the game runs on your PC.** Chat, party, duties, map, hotbars and fights come along with you.
 
 - Step away from your PC and still get Tells, duty pops and party invites.
 - Keep chat, map and hotbars at hand on a second screen while you play.
@@ -13,7 +13,7 @@
 XIV Satchel is free, with no account, ads or analytics. You need a Windows PC and a Dalamud plugin, which connects the game to the app.
 
 > [!NOTE]
-> XIV Satchel used to be called XIV Chat. Until version 0.9.17, the app and the plugin still show the old name.
+> XIV Satchel used to be called XIV Chat. Until version 0.9.17, iOS still shows that name, the plugin is listed as **XIV Chat Bridge** and `/xivchat` opens its window.
 
 > [!WARNING]
 > Dalamud and third-party plugins break Square Enix's Terms of Service. Use them at your own risk.
@@ -190,7 +190,7 @@ No PC nearby? In **Settings**, tap **Try Without a PC** to explore with made-up 
 ### 3. Connect the app
 
 1. Start the game and connect your iPhone or iPad to the same network as your PC.
-2. In game, type `/xivchat` and copy the token.
+2. In game, type `/xivchat` to open the plugin's window, then copy the token.
 3. Open the app, choose your tabs and follow the steps to **Set Up Connection**.
 4. If iOS asks, allow access to the local network.
 5. Pick your PC, enter the token and tap **Connect**.
@@ -262,28 +262,28 @@ Since version 0.9.14:
 - **Saved PCs:** keep several PCs, with one address for home and one for away, and switch with a tap.
 - **Controller:** walk or run without holding the stick, use your Macro 99 from its own button and see your target's HP.
 - **Battle history:** read fights past the latest 500 from iCloud, and delete old ones by age or date.
-- **Invites:** to invite a player from the app, **Phone control** now has to be on in `/xivchat`.
+- **Invites:** to invite a player from the app, **Phone control** now has to be on in the plugin's window.
 
 ### How to update
 
 1. Update the app in TestFlight when version 0.9.16 appears there.
-2. In game, type `/xlplugins` and update **XIV Chat Bridge**.
+2. In game, type `/xlplugins` and update the plugin.
 
 Your token and settings stay as they are. If iCloud sync is on, your saved PC addresses now [sync too](#privacy-and-safety).
 
 Dalamud finds new plugin versions on its own. To install them automatically:
 
 1. Type `/xlsettings` and open **Auto-Updates**.
-2. Under **Per-plugin overrides**, add XIV Chat Bridge and pick **Always update this**.
+2. Under **Per-plugin overrides**, add the plugin and pick **Always update this**.
 
 ## Privacy and safety
 
 **Your connection**
 - Chat goes straight from your PC to your device, with no server in between.
 - The connection is encrypted, and your token is never sent over it.
-- Nobody can connect without your token. Keep it to yourself: it lets people write as you. You can replace it in `/xivchat`.
+- Nobody can connect without your token. Keep it to yourself: it lets people write as you. You can replace it in the plugin's window.
 - Never open the plugin's port on your router. Away from home, use a VPN such as [Tailscale](https://tailscale.com).
-- **Phone control** starts switched on. It lets the app use your hotbars, teleport and invite players. You can turn it off in `/xivchat`.
+- **Phone control** starts switched on. It lets the app use your hotbars, teleport and invite players. You can turn it off in the plugin's window.
 
 **Your data**
 - The app keeps your data on your device. If you back up your device to iCloud, the backup includes your saved chat.
@@ -302,21 +302,21 @@ Questions about your data? Write to [xivsatchel@proton.me](mailto:xivsatchel@pro
 
 ## Problems?
 
-**The app doesn't find your PC.** Check that the game is running and both devices use the same network. In iOS Settings, let XIV Chat use the local network. You can also type the address and port shown in `/xivchat`.
+**The app doesn't find your PC.** Check that the game is running and both devices use the same network. In iOS Settings, let the app use the local network. You can also type the address and port shown in the plugin's window.
 
-**The token doesn't match.** Copy it again from `/xivchat`.
+**The token doesn't match.** Copy it again from the plugin's window.
 
-**Alerts don't arrive.** Allow notifications for XIV Chat in iOS Settings. In the app, keep **Stay Connected in Background** on. It plays silent audio and uses a little more battery.
+**Alerts don't arrive.** Allow the app's notifications in iOS Settings. In the app, keep **Stay Connected in Background** on. It plays silent audio and uses a little more battery.
 
 **Battle or Training stays empty.** Type `/iinact` and check that **Status** says **Listening on**. Data appears in the next fight.
 
 **A fight is missing its details.** Tap **Refresh** in Battle.
 
-**The controls don't respond.** Type `/xivchat` and check that **Phone control** is on. If the sticks do nothing, turn on the gamepad in the game's System Configuration. The trackpad needs the game window in front.
+**The controls don't respond.** In the plugin's window, check that **Phone control** is on. If the sticks do nothing, turn on the gamepad in the game's System Configuration. The trackpad needs the game window in front.
 
-**Game requests don't appear.** In **Settings**, check that **Show in the App** is on under **Game Requests**. In `/xivchat`, turn on **Phone control** and **Answers to game prompts**.
+**Game requests don't appear.** In **Settings**, check that **Show in the App** is on under **Game Requests**. In the plugin's window, turn on **Phone control** and **Answers to game prompts**.
 
-**Teleport is off, or you can't invite a player.** Type `/xivchat` and turn on **Phone control**.
+**Teleport is off, or you can't invite a player.** Turn on **Phone control** in the plugin's window.
 
 **Retainer times are missing.** Open a summoning bell once in game.
 

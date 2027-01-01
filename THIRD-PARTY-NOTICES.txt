@@ -1,4 +1,4 @@
-XIV Chat Bridge includes the following libraries.
+The plugin includes the following libraries.
 
 
 ================================================================

@@ -13,7 +13,7 @@
 XIV Satchel è gratuita, senza account, pubblicità o statistiche d'uso. Servono un PC Windows e un plugin di Dalamud, che collega il gioco all'app.
 
 > [!NOTE]
-> XIV Satchel si chiamava XIV Chat. Fino alla versione 0.9.17, app e plugin mostrano ancora il vecchio nome.
+> XIV Satchel si chiamava XIV Chat. Fino alla versione 0.9.17 iOS mostra ancora quel nome, il plugin in elenco è **XIV Chat Bridge** e `/xivchat` ne apre la finestra.
 
 > [!WARNING]
 > Dalamud e i plugin di terze parti violano i termini di servizio di Square Enix. Li usi a tuo rischio.
@@ -190,7 +190,7 @@ Non hai il PC vicino? In **Impostazioni** tocca **Prova senza PC** per esplorarl
 ### 3. Collega l'app
 
 1. Avvia il gioco e collega iPhone o iPad alla stessa rete del PC.
-2. Nel gioco scrivi `/xivchat` e copia il token.
+2. Nel gioco scrivi `/xivchat` per aprire la finestra del plugin e copia il token.
 3. Apri l'app, scegli le schede e segui i passi fino a **Configura il collegamento**.
 4. Se iOS lo chiede, consenti l'accesso alla rete locale.
 5. Scegli il PC, inserisci il token e tocca **Collega**.
@@ -262,28 +262,28 @@ Dalla versione 0.9.14:
 - **PC salvati:** tieni più PC, con un indirizzo per casa e uno per fuori, e cambia con un tocco.
 - **Controller:** cammina o corri senza tenere la levetta, usa la Macro 99 da un tasto tutto suo e leggi gli HP del bersaglio.
 - **Storico dei combattimenti:** leggi da iCloud quelli oltre gli ultimi 500, ed elimina i vecchi per età o per data.
-- **Inviti:** per invitare un giocatore dall'app, ora **Controllo dal telefono** deve essere acceso in `/xivchat`.
+- **Inviti:** per invitare un giocatore dall'app, ora **Controllo dal telefono** deve essere acceso nella finestra del plugin.
 
 ### Come aggiornare
 
 1. Aggiorna l'app da TestFlight quando compare la 0.9.16.
-2. Nel gioco scrivi `/xlplugins` e aggiorna **XIV Chat Bridge**.
+2. Nel gioco scrivi `/xlplugins` e aggiorna il plugin.
 
 Token e impostazioni restano come sono. Se la sincronizzazione con iCloud è accesa, ora [comprende](#privacy-e-sicurezza) anche gli indirizzi dei PC salvati.
 
 Dalamud trova da solo le nuove versioni del plugin. Per installarle in automatico:
 
 1. Scrivi `/xlsettings` e apri **Auto-Updates**.
-2. In **Per-plugin overrides** aggiungi XIV Chat Bridge e scegli **Always update this**.
+2. In **Per-plugin overrides** aggiungi il plugin e scegli **Always update this**.
 
 ## Privacy e sicurezza
 
 **Il collegamento**
 - La chat passa direttamente dal PC al tuo dispositivo, senza server in mezzo.
 - Il collegamento è cifrato e il token non viene mai trasmesso.
-- Senza il tuo token nessuno si collega. Non darlo a nessuno: permette di scrivere al posto tuo. Puoi cambiarlo in `/xivchat`.
+- Senza il tuo token nessuno si collega. Non darlo a nessuno: permette di scrivere al posto tuo. Puoi cambiarlo nella finestra del plugin.
 - Non aprire mai la porta del plugin sul router. Fuori casa usa una VPN come [Tailscale](https://tailscale.com).
-- **Controllo dal telefono** parte acceso. Permette all'app di usare le hotbar, fare Teleport e invitare giocatori. Puoi spegnerlo in `/xivchat`.
+- **Controllo dal telefono** parte acceso. Permette all'app di usare le hotbar, fare Teleport e invitare giocatori. Puoi spegnerlo nella finestra del plugin.
 
 **I tuoi dati**
 - L'app tiene i tuoi dati sul dispositivo. Se ne fai il backup su iCloud, il backup comprende la chat salvata.
@@ -302,21 +302,21 @@ Hai domande sui tuoi dati? Scrivi a [xivsatchel@proton.me](mailto:xivsatchel@pro
 
 ## Problemi?
 
-**L'app non trova il PC.** Controlla che il gioco sia aperto e che i due dispositivi usino la stessa rete. Nelle Impostazioni di iOS consenti a XIV Chat l'accesso alla rete locale. Puoi anche scrivere l'indirizzo e la porta mostrati in `/xivchat`.
+**L'app non trova il PC.** Controlla che il gioco sia aperto e che i due dispositivi usino la stessa rete. Nelle Impostazioni di iOS consenti all'app l'accesso alla rete locale. Puoi anche scrivere l'indirizzo e la porta mostrati nella finestra del plugin.
 
-**Il token non corrisponde.** Copialo di nuovo da `/xivchat`.
+**Il token non corrisponde.** Copialo di nuovo dalla finestra del plugin.
 
-**Gli avvisi non arrivano.** Consenti le notifiche di XIV Chat nelle Impostazioni di iOS. Nell'app tieni acceso **Resta collegato in background**. Usa un audio muto e un po' più di batteria.
+**Gli avvisi non arrivano.** Consenti le notifiche dell'app nelle Impostazioni di iOS. Nell'app tieni acceso **Resta collegato in background**. Usa un audio muto e un po' più di batteria.
 
 **Battaglia o Allenamento restano vuoti.** Scrivi `/iinact` e controlla che in **Status** compaia **Listening on**. I dati arrivano dal combattimento successivo.
 
 **Mancano i dettagli di un combattimento.** Tocca **Aggiorna** in Battaglia.
 
-**I comandi non rispondono.** Scrivi `/xivchat` e controlla che **Controllo dal telefono** sia attivo. Se le levette non fanno niente, attiva il gamepad nella Configurazione di sistema del gioco. Il trackpad richiede la finestra del gioco in primo piano.
+**I comandi non rispondono.** Nella finestra del plugin controlla che **Controllo dal telefono** sia attivo. Se le levette non fanno niente, attiva il gamepad nella Configurazione di sistema del gioco. Il trackpad richiede la finestra del gioco in primo piano.
 
-**Le richieste del gioco non compaiono.** In **Impostazioni** controlla che **Mostra nell'app** sia acceso, sotto **Richieste del gioco**. In `/xivchat` attiva **Controllo dal telefono** e **Risposta alle richieste del gioco**.
+**Le richieste del gioco non compaiono.** In **Impostazioni** controlla che **Mostra nell'app** sia acceso, sotto **Richieste del gioco**. Nella finestra del plugin attiva **Controllo dal telefono** e **Risposta alle richieste del gioco**.
 
-**Teleport è spento, o non puoi invitare un giocatore.** Scrivi `/xivchat` e attiva **Controllo dal telefono**.
+**Teleport è spento, o non puoi invitare un giocatore.** Attiva **Controllo dal telefono** nella finestra del plugin.
 
 **Mancano i tempi dei Retainers.** Apri una volta il campanello nel gioco.
 
